@@ -2,6 +2,8 @@
 
 Painel interativo que acompanha as pessoas que publicaram no Simpósio Brasileiro de Sistemas Colaborativos (SBSC) entre 2016 e 2026: entrada, retenção, intermitência e evasão por coorte, as cidades-sede e as origens institucionais. Ele é o painel descrito no artigo *"Como anda a comunidade brasileira de sistemas colaborativos? Uma análise cientométrica de recorrência de autores"* (SBSC 2027, trilha NIER).
 
+**Acesse o painel online:** https://aleixon07.github.io/dashboard_autores_SBSC_cientometria/
+
 Este repositório traz:
 
 - o **painel** (`index.html`), que roda no navegador, sem instalação;
