@@ -1,0 +1,1428 @@
+<meta name="dash-one-writer">
+<style>
+.sb { --ff: var(--font-anthropic-sans); --ffd: var(--font-anthropic-serif); }
+.sb.f-arial { --ff: Arial, 'Helvetica Neue', Helvetica, sans-serif; --ffd: Arial, 'Helvetica Neue', Helvetica, sans-serif; }
+.sb.f-times { --ff: 'Times New Roman', Times, 'Liberation Serif', serif; --ffd: 'Times New Roman', Times, 'Liberation Serif', serif; }
+.sb.f-mono { --ff: ui-monospace, 'Cascadia Mono', Consolas, monospace; --ffd: ui-monospace, 'Cascadia Mono', Consolas, monospace; }
+.sb { display: grid; gap: var(--cds-gap-xl); max-width: 76rem; margin-inline: auto; font-family: var(--ff); color: var(--color-fg); }
+.sb h1 { margin: 0; font-family: var(--ffd); font-weight: 400; font-size: calc(calc(var(--cds-font-size-title) * var(--z, 1)) * 1.35); line-height: 1.15; text-wrap: balance; }
+.sb h2 { margin: 0 0 var(--cds-gap-sm); font-size: calc(var(--cds-font-size-heading) * var(--z, 1)); font-weight: var(--cds-font-weight-medium); }
+.sb .lead { margin: var(--cds-gap-sm) 0 0; max-width: 62ch; font-size: calc(var(--cds-font-size-body) * var(--z, 1)); color: var(--color-fg-muted); line-height: 1.5; }
+.sb .lead b { color: var(--color-fg); font-weight: 600; font-variant-numeric: tabular-nums; }
+.sb .hrow { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: flex-start; justify-content: space-between; }
+.sb .aj { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
+.sb button.btn:disabled { opacity: .45; cursor: default; }
+.sb .filters { padding: var(--cds-pad-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); display: grid; gap: var(--cds-gap-md); }
+.sb .frow { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; }
+.sb .field { display: grid; gap: 4px; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .fbtns { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); margin-left: auto; }
+.sb button.btn { font: inherit; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); padding: .3rem .7rem; color: var(--color-fg); background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); cursor: pointer; }
+.sb button.btn:hover { background: var(--color-panel); }
+.sb button.btn:focus-visible, .sb .chk input:focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 2px; }
+.sb .trilhas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: var(--cds-gap-md); }
+.sb fieldset.fgroup { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: 6px; align-content: start; }
+.sb fieldset.fgroup legend { padding: 0; margin-bottom: 6px; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .chk { display: flex; align-items: baseline; gap: .5rem; font-size: calc(var(--cds-font-size-body) * var(--z, 1)); line-height: 1.35; cursor: pointer; }
+.sb .chk input { margin: 0; flex: none; transform: translateY(2px); }
+.sb .chk .ct { color: var(--color-fg-muted); font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sb .chk .ct::before { content: "("; } .sb .chk .ct::after { content: ")"; }
+.sb .coortes { display: grid; gap: var(--cds-gap-sm); }
+.sb .crow { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; justify-content: space-between; }
+.sb .fbtns2 { display: flex; gap: var(--cds-gap-sm); }
+.sb .cks { display: flex; flex-wrap: wrap; gap: 6px; }
+.sb .cks label { display: inline-flex; align-items: center; gap: .4rem; padding: .2rem .55rem; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); cursor: pointer; }
+.sb .cks label:has(input:checked) { background: var(--color-bg); }
+.sb .cks input { margin: 0; }
+.sb .cks input:focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 2px; }
+.sb .cks i { width: .6rem; height: .6rem; border-radius: 2px; display: inline-block; }
+.sb .cks .ct { color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.sb .cks .ct::before { content: "("; } .sb .cks .ct::after { content: ")"; }
+.sb .fnote { margin: 0; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: var(--cds-gap-md); }
+.sb .tile { padding: var(--cds-pad-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); display: grid; gap: 2px; align-content: start; }
+.sb .tile .lab { font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .tile .val { font-family: var(--ffd); font-weight: 400; font-size: calc(calc(var(--cds-font-size-title) * var(--z, 1)) * 1.6); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.sb .tile .note { font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
+.sb section.quem { container-type: inline-size; }
+.sb .grid.qc { grid-template-columns: minmax(0, 1fr); }
+@container (min-width: 44rem) {
+  .sb .grid.qc { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+  .sb .grid.qc .ret { grid-row: 1 / span 2; }
+}
+.sb .card { padding: var(--cds-pad-lg); background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); min-width: 0; display: grid; gap: var(--cds-gap-sm); align-content: start; }
+.sb .card h3 { margin: 0; font-size: calc(var(--cds-font-size-heading) * var(--z, 1)); font-weight: var(--cds-font-weight-medium); }
+.sb .card p { margin: 0; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); line-height: 1.45; }
+.sb .legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .legend span::before { content: ""; display: inline-block; width: .6rem; height: .6rem; border-radius: 2px; margin-right: .35rem; background: var(--sw, currentColor); }
+.sb section.sedes, .sb section.permanencia { display: grid; gap: var(--cds-gap-md); }
+.sb section.quem > .card.membros { margin-top: var(--cds-gap-md); }
+.sb #tbl-coorte th:nth-child(3), .sb #tbl-coorte td:nth-child(3) { text-align: left; white-space: normal; }
+.sb #tbl-perm th:nth-child(2), .sb #tbl-perm td:nth-child(2) { text-align: right; }
+.sb #tbl-perm td:nth-child(2) { min-width: 0; white-space: nowrap; }
+.sb .chart svg .uf { stroke: var(--color-bg); stroke-width: 1; }
+.sb .mcard { position: absolute; top: 8px; right: 8px; z-index: 4; display: grid; gap: 2px; padding: var(--cds-pad-xs) var(--cds-pad-sm); background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); pointer-events: none; }
+.sb .mcard .mt { font-weight: 600; font-size: calc(var(--cds-font-size-heading) * var(--z, 1)); }
+.sb .mcard .ms { display: flex; align-items: center; gap: .4rem; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); }
+.sb .mcard .ms i { width: .6rem; height: .6rem; border-radius: 2px; display: inline-block; }
+.sb .mcard .mm { font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.sb .rampa { display: inline-flex; align-items: center; gap: .5rem; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.sb .rampa .barra { display: inline-block; width: 8rem; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #2b59a6, #6aa6e0); }
+.sb .legenda { min-height: 1.5em; font-variant-numeric: tabular-nums; }
+.sb .chart svg text.halo { paint-order: stroke; stroke: var(--color-bg); stroke-width: 3px; stroke-linejoin: round; }
+.sb .chart svg text.ano-voo { fill: var(--color-fg); font-weight: 700; font-size: calc(var(--cds-font-size-heading) * var(--z, 1)); paint-order: stroke; stroke: var(--color-bg); stroke-width: 4px; stroke-linejoin: round; }
+.sb .chart svg .sede-contorno { fill: none; stroke: var(--color-fg); stroke-width: 2.6; stroke-linejoin: round; }
+@media (prefers-reduced-motion: no-preference) {
+  .sb .chart svg path.fluxo { stroke-dasharray: 1; stroke-dashoffset: 1; animation: sbdesenha .9s ease-out forwards; }
+  .sb .chart svg path.ponta { opacity: 0; animation: sbponta .25s ease-out forwards; }
+  @keyframes sbdesenha { to { stroke-dashoffset: 0; } }
+  @keyframes sbponta { to { opacity: 1; } }
+}
+.sb .anim { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); align-items: end; }
+.sb .anim .slider { flex: 1 1 10rem; min-width: 8rem; accent-color: var(--color-fg-muted); }
+.sb .anim .rot { font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg); font-variant-numeric: tabular-nums; min-width: 9rem; }
+.sb .chart svg .seta { fill: none; stroke: var(--color-fg-muted); stroke-width: 1.5; opacity: .85; }
+.sb .chart svg .seta.tracejada { stroke-dasharray: 5 4; }
+.sb .chart svg .onda { fill: none; stroke: var(--cds-chart-muted); stroke-width: 1.5; opacity: .35; }
+@media (prefers-reduced-motion: no-preference) {
+  .sb .chart svg .onda { transform-box: fill-box; transform-origin: center; animation: sbonda 1.8s ease-out infinite; }
+  .sb .chart svg .onda.b { animation-delay: .9s; }
+  @keyframes sbonda { from { transform: scale(1); opacity: .55; } to { transform: scale(2.4); opacity: 0; } }
+}
+.sb .chart svg text.ano-seta { fill: var(--color-fg); font-weight: 600; }
+.sb .chart svg text.sub { fill: var(--color-fg-muted); }
+.sb #tbl-sedes th:nth-child(-n+4), .sb #tbl-sedes td:nth-child(-n+4) { text-align: left; }
+.sb #tbl-sedes td:nth-child(2) { min-width: 0; white-space: nowrap; }
+.sb .chart { position: relative; min-height: 220px; }
+.sb .chart.tall { min-height: 330px; }
+.sb .chart svg { display: block; overflow: visible; }
+.sb .chart svg text { font-family: var(--ff); font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); fill: var(--color-fg-muted); }
+.sb .chart svg text.strong { fill: var(--color-fg); }
+.sb .chart .grid-l { stroke: var(--cds-chart-grid); stroke-width: 1; }
+.sb .chart .axis-l { stroke: var(--cds-chart-axis); stroke-width: 1; }
+.sb .chart .empty { margin: 0; padding-top: 4rem; text-align: center; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); }
+.sb .tip { position: absolute; z-index: 5; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); white-space: nowrap; }
+.sb .tip .tip-h { color: var(--cds-text-secondary); margin-bottom: 2px; }
+.sb .tip .tip-l { display: flex; align-items: center; gap: .4rem; font-variant-numeric: tabular-nums; }
+.sb .tip i { width: .55rem; height: .55rem; border-radius: 2px; display: inline-block; }
+.sb [data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
+.sb .tools { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; justify-content: space-between; }
+.sb .tools input { font: inherit; font-size: calc(var(--cds-font-size-body) * var(--z, 1)); padding: .35rem .6rem; min-width: min(100%, 16rem); background: var(--color-bg); color: var(--color-fg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.sb .tools .count { font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.sb .tbox { max-height: 30rem; overflow: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.sb table { border-collapse: collapse; width: 100%; font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); font-variant-numeric: tabular-nums; }
+.sb th, .sb td { padding: .4rem .6rem; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+.sb th:nth-child(-n+2), .sb td:nth-child(-n+2) { text-align: left; }
+.sb td:nth-child(2) { white-space: normal; min-width: 14rem; }
+.sb thead th { position: sticky; top: 0; background: var(--color-panel); z-index: 1; }
+.sb th button { all: unset; cursor: pointer; font-weight: var(--cds-font-weight-medium); color: var(--color-fg); }
+.sb th button:focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 2px; }
+.sb th[aria-sort=ascending] button::after { content: " \2191"; }
+.sb th[aria-sort=descending] button::after { content: " \2193"; }
+.sb td.zero { color: var(--color-fg-muted); }
+.sb th.pres, .sb td.pres { text-align: left; }
+.sb th.pres .pres-rot { display: block; }
+.sb .pres svg { display: block; overflow: visible; }
+.sb .pres svg text { font-family: var(--ff); font-size: 11px; fill: var(--color-fg-muted); }
+.sb .pres svg text.n { fill: #fff; font-weight: 700; font-variant-numeric: tabular-nums; }
+.sb .pres svg circle.vazia { fill: none; stroke: var(--color-fg-muted); stroke-width: 1.2; opacity: .55; }
+.sb .pres svg line.elo { stroke-width: 2.5; stroke-linecap: round; }
+.sb details { font-size: calc(var(--cds-font-size-caption) * var(--z, 1)); color: var(--color-fg-muted); line-height: 1.5; }
+.sb details summary { cursor: pointer; color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.sb details dl { margin: var(--cds-gap-sm) 0 0; display: grid; gap: var(--cds-gap-sm); max-width: 70ch; }
+.sb details dt { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.sb details dd { margin: 0; }
+</style>
+
+<div class="sb">
+  <header>
+    <div class="hrow">
+      <h1 id="titulo">Autores do SBSC</h1>
+      <div class="aj" role="group" aria-label="Aparência">
+        <span class="fnote">Fonte</span>
+        <button type="button" class="btn" id="z-menos" aria-label="Diminuir o tamanho da fonte">A−</button>
+        <button type="button" class="btn" id="z-mais" aria-label="Aumentar o tamanho da fonte">A+</button>
+        <button type="button" class="btn" id="z-reset" aria-label="Tamanho padrão da fonte">Padrão</button>
+        <select class="dash-select" id="f-fam" aria-label="Tipo de fonte">
+          <option value="padrao">Padrão do painel</option>
+          <option value="arial">Arial (sem serifa)</option>
+          <option value="times">Times New Roman (com serifa)</option>
+          <option value="mono">Monoespaçada</option>
+        </select>
+        <span class="fnote">Tema</span>
+        <select class="dash-select" id="f-tema" aria-label="Tema claro ou escuro">
+          <option value="auto">Automático</option>
+          <option value="claro">Claro</option>
+          <option value="escuro">Escuro</option>
+        </select>
+      </div>
+    </div>
+    <p class="lead"><b data-draw="num" data-source="autorias" data-k="so_um_ano_pct" data-fmt="pct">—</b> das pessoas deste recorte publicaram em um único ano.
+      <span id="lead-ret">Das que publicaram em <b data-draw="num" data-source="autorias" data-k="ini" data-fmt="raw">—</b>, só <b data-draw="num" data-source="autorias" data-k="ret_ini" data-fmt="pct">—</b> publicaram também em <b data-draw="num" data-source="autorias" data-k="fim" data-fmt="raw">—</b>.</span></p>
+  </header>
+
+  <section class="filters" id="filtros" aria-label="Filtros">
+    <div class="frow">
+      <label class="field">De
+        <select class="dash-select" id="f-de" data-draw="f_de" data-source="autorias"></select>
+      </label>
+      <label class="field">Até
+        <select class="dash-select" id="f-ate" data-draw="f_ate" data-source="autorias"></select>
+      </label>
+      <div class="fbtns">
+        <button type="button" class="btn" id="f-todas">Marcar todas as trilhas</button>
+        <button type="button" class="btn" id="f-nenhuma">Desmarcar todas</button>
+        <button type="button" class="btn" id="f-reset">Redefinir</button>
+      </div>
+    </div>
+    <div class="trilhas" id="f-trilhas" data-draw="f_trilhas" data-source="autorias"></div>
+    <p class="fnote">O número entre parênteses é a quantidade de artigos da trilha no período escolhido. Tudo abaixo é recalculado só com o que está marcado.</p>
+  </section>
+
+  <section class="tiles" aria-label="Totais do recorte">
+    <div class="tile"><span class="lab">Pessoas distintas</span><span class="val" data-draw="num" data-source="autorias" data-k="pessoas" data-fmt="int">—</span><span class="note">após unir variantes de nome</span></div>
+    <div class="tile"><span class="lab">Artigos</span><span class="val" data-draw="num" data-source="autorias" data-k="artigos" data-fmt="int">—</span><span class="note">Anais e Anais Estendidos</span></div>
+    <div class="tile"><span class="lab">Autorias</span><span class="val" data-draw="num" data-source="autorias" data-k="autorias" data-fmt="int">—</span><span class="note">uma por autor em cada artigo</span></div>
+    <div class="tile"><span class="lab">Instituições</span><span class="val" data-draw="num" data-source="autorias" data-k="instituicoes" data-fmt="int">—</span><span class="note">após padronizar siglas e nomes</span></div>
+  </section>
+
+  <section>
+    <h2>Quem publica</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Artigos por edição</h3>
+        <p>Anais e Anais Estendidos.</p>
+        <div class="legend"><span data-swatch="0">Anais</span><span data-swatch="1">Anais Estendidos</span></div>
+        <div class="chart" data-draw="c_edicoes" data-source="autorias"></div>
+      </div>
+      <div class="card">
+        <h3>Pessoas que publicaram em cada ano</h3>
+        <p>Nova = primeira aparição dentro do recorte. No primeiro ano do recorte todas contam como novas.</p>
+        <div class="legend"><span data-swatch="0">Novas no recorte</span><span data-swatch="2">Já tinham publicado antes</span></div>
+        <div class="chart" data-draw="c_pessoas" data-source="autorias"></div>
+        <p style="margin-top:1rem">Crescimento de cada edição em relação à edição anterior (%). Sem ponto quando a edição anterior tem zero pessoas naquele grupo.</p>
+        <div class="legend"><span data-swatch="0">Novas no recorte</span><span data-swatch="2">Já tinham publicado antes</span></div>
+        <div class="chart" data-draw="c_cresc" data-source="autorias"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quem">
+    <h2>Quem continua</h2>
+    <div class="grid qc">
+      <div class="card ret">
+        <h3>Retenção por coorte</h3>
+        <p>De cada grupo, que parte voltou a publicar em cada ano. A coorte é o ano da primeira aparição no recorte. Clique em um ponto para ver quem da coorte publicou naquele ano.</p>
+        <div class="coortes">
+          <div class="crow">
+            <span class="fnote">Coortes no gráfico (o número é o tamanho do grupo):</span>
+            <span class="fbtns2">
+              <button type="button" class="btn" id="c-todas">Todas</button>
+              <button type="button" class="btn" id="c-nenhuma">Nenhuma</button>
+            </span>
+          </div>
+          <div class="cks" id="f-coortes" data-draw="f_coortes" data-source="autorias"></div>
+        </div>
+        <div class="chart tall" data-draw="c_retencao" data-source="autorias"></div>
+      </div>
+      <div class="card">
+        <h3>Em quantos anos cada pessoa publicou</h3>
+        <p>Número de anos distintos em que a pessoa publicou, dentro do recorte.</p>
+        <div class="chart" data-draw="c_perm" data-source="autorias"></div>
+      </div>
+      <div class="card">
+        <h3>Último ano de participação</h3>
+        <p>Quem tem o último ano do recorte como último ano ainda pode continuar depois dele.</p>
+        <div class="chart" data-draw="c_ultima" data-source="autorias"></div>
+      </div>
+    </div>
+    <div class="card membros" id="membros">
+      <h3>Pessoas de cada coorte</h3>
+      <p>Escolha uma coorte e, se quiser, um ano para ver quem daquela coorte publicou nele (ou clique em um ponto do gráfico de retenção). A lista mostra só quem publicou, em ordem alfabética. Em cada linha, a bolinha cheia marca uma edição em que a pessoa publicou, com o número de artigos dentro; a bolinha vazia marca uma edição sem publicação no SBSC; a linha liga a primeira à última publicação.</p>
+      <div class="tools">
+        <label class="field">Coorte
+          <select class="dash-select" id="f-coorte-ver" data-draw="f_coorte_ver" data-source="autorias"></select>
+        </label>
+        <label class="field">Publicaram em
+          <select class="dash-select" id="f-ano-ver" data-draw="f_ano_ver" data-source="autorias"></select>
+        </label>
+        <input type="search" id="q-coorte" placeholder="Buscar por nome ou instituição" aria-label="Buscar na coorte">
+        <span class="count" data-draw="coorte_count" data-source="autorias">—</span>
+      </div>
+      <div class="tbox">
+        <table id="tbl-coorte" data-source="autorias">
+          <thead><tr><th>Nome</th><th>Instituição principal</th><th class="pres"><span class="pres-rot">Edições em que publicou</span><div class="pres-cab" data-draw="th_coorte_anos"></div></th></tr></thead>
+          <tbody data-draw="tbody_coorte"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="permanencia">
+    <h2>Permanência e ausência no evento</h2>
+    <div class="tiles" aria-label="Taxas gerais de permanência">
+      <div class="tile"><span class="lab">Permanência geral</span><span class="val" data-draw="num" data-source="autorias" data-k="perm_geral" data-fmt="pct1">—</span><span class="note">das pessoas de uma edição que voltam na seguinte</span></div>
+      <div class="tile"><span class="lab">Ausência na edição seguinte</span><span class="val" data-draw="num" data-source="autorias" data-k="aus_geral" data-fmt="pct1">—</span><span class="note">não voltam na seguinte; pode ser temporária</span></div>
+      <div class="tile"><span class="lab">Estreantes que permanecem</span><span class="val" data-draw="num" data-source="autorias" data-k="est_perm" data-fmt="pct1">—</span><span class="note">primeira vez no recorte</span></div>
+      <div class="tile"><span class="lab">Veteranas que permanecem</span><span class="val" data-draw="num" data-source="autorias" data-k="vet_perm" data-fmt="pct1">—</span><span class="note">já tinham aparecido antes</span></div>
+      <div class="tile"><span class="lab">Aparecem em 2+ edições</span><span class="val" data-draw="num" data-source="autorias" data-k="recorrencia" data-fmt="pct1">—</span><span class="note">de todas as pessoas do recorte</span></div>
+    </div>
+    <p class="fnote">Das pessoas ausentes na edição seguinte, <b data-draw="num" data-source="autorias" data-k="volta_depois" data-fmt="pct1">—</b> voltam em alguma edição depois. <b data-draw="num" data-source="autorias" data-k="nunca_mais" data-fmt="pct1">—</b> das presentes nunca mais aparecem no recorte. Os dois números só consideram passagens até a penúltima edição. Ausência no evento não é abandono da pesquisa.</p>
+        <div class="card">
+      <h3>Permanência por passagem de edição</h3>
+      <p>De cada edição, que parte voltou na seguinte. Estreantes e veteranas separadas. 2018 e 2020 não tiveram edição, então 2017→2019 e 2019→2021 contam como uma passagem.</p>
+      <div class="legend"><span data-swatch="0">Geral</span><span data-swatch="1">Estreantes</span><span data-swatch="2">Veteranas</span></div>
+      <div class="chart" data-draw="c_perm_ed" data-source="autorias" style="width:75%;margin-inline:auto"></div>
+    </div>
+  </section>
+
+  <section class="sedes quem">
+    <h2>Onde o evento aconteceu</h2>
+    <div class="grid qc sg">
+      <div class="card ret">
+        <h3>De onde vêm as pessoas de cada edição</h3>
+        <p>Escolha o ano da edição. O estado-sede fica em destaque e cada seta sai de um estado de origem até a sede; quanto mais grossa, mais pessoas. O estado de origem é o da primeira instituição de cada autor, e não o de onde a pessoa viajou.</p>
+        <div class="cks" id="f-anomapa" data-draw="f_anomapa" data-source="sedes"></div>
+        <div class="legend"><span data-swatch="0">Sudeste</span><span data-swatch="1">Nordeste</span><span data-swatch="2">Norte</span><span data-swatch="3">Sul</span><span data-swatch="4">Centro-Oeste</span></div>
+        <div class="chart mapa" data-draw="c_origem" data-source="autorias sedes estados"></div>
+        <p class="fnote legenda" data-draw="o_resumo" data-source="autorias sedes"></p>
+      </div>
+      <div class="card">
+        <h3>Pessoas por estado de origem</h3>
+        <p>As 12 maiores origens na edição escolhida, incluindo quem é do próprio estado-sede.</p>
+        <div class="chart tall" data-draw="c_origens" data-source="autorias sedes estados"></div>
+      </div>
+      <div class="card">
+        <h3>Pessoas por edição, segundo a região da sede</h3>
+        <p>Pessoas distintas que publicaram em cada edição (Anais e Anais Estendidos), coloridas pela região da cidade-sede.</p>
+        <div class="legend"><span data-swatch="0">Sudeste</span><span data-swatch="1">Nordeste</span><span data-swatch="2">Norte</span><span data-swatch="3">Sul</span><span data-swatch="4">Centro-Oeste</span><span data-swatch="m">Online</span></div>
+        <div class="chart" data-draw="c_sede_pessoas" data-source="autorias sedes"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Edições</h3>
+      <p>Sede, região e tamanho de cada edição, dentro do recorte escolhido nos filtros do topo.</p>
+      <div class="tbox">
+        <table id="tbl-sedes" data-source="sedes autorias">
+          <thead><tr>
+            <th>Ano</th><th>Sede</th><th>Região</th><th>Formato</th><th>Artigos</th><th>Autorias</th><th>Pessoas</th>
+          </tr></thead>
+          <tbody data-draw="tbody_sedes"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>De onde vêm</h2>
+    <div class="card">
+      <h3>Instituições com mais pessoas</h3>
+      <p>Pessoas distintas por instituição, as 12 maiores. Quem tem duas afiliações conta nas duas.</p>
+      <div class="chart tall" data-draw="c_inst" data-source="autorias"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Autores</h2>
+    <div class="tools">
+      <input type="search" id="q-autores" placeholder="Buscar por nome ou instituição" aria-label="Buscar autor">
+      <span class="count" data-draw="autores_count" data-source="autorias">—</span>
+    </div>
+    <div class="tbox">
+      <table id="tbl-autores" data-source="autorias">
+        <thead data-draw="thead_autores"></thead>
+        <tbody data-draw="tbody_autores"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>Como ler estes números</summary>
+    <dl>
+      <dt>Recorte</dt>
+      <dd>Período e trilhas marcados no topo. Totais, gráficos e tabela são recalculados só com esses artigos. "Novo", coorte e retenção também valem só dentro do recorte.</dd>
+      <dt>Trilha</dt>
+      <dd>A seção em que o artigo aparece no SOL. O concurso de teses tem dois nomes ao longo dos anos (com e sem "TCCs") e foi unificado em uma trilha.</dd>
+      <dt>Pessoa distinta</dt>
+      <dd>Variantes do mesmo nome foram unidas (iniciais, nomes do meio, acentos), com revisão manual dos casos duvidosos.</dd>
+      <dt>Retenção</dt>
+      <dd>Parte de uma coorte que publicou de novo em determinado ano. Voltar um ano depois e voltar quatro anos depois contam do mesmo jeito.</dd>
+      <dt>Permanência e ausência</dt>
+      <dd>A unidade é a edição: 2018 e 2020 não tiveram edição, então de 2017 para 2019 e de 2019 para 2021 é uma passagem só. Permanência é a parte das pessoas de uma edição que também está na seguinte; ausência é o restante. Ausência é falta no evento, não abandono da pesquisa, e pode ser temporária. Presença = ao menos um artigo, nos Anais ou nos Anais Estendidos.</dd>
+      <dt>Pessoas de cada coorte</dt>
+      <dd>Lista quem apareceu pela primeira vez em cada ano do recorte e os anos em que cada pessoa publicou, em ordem alfabética. Escolhendo um ano em "Publicaram em" (ou clicando num ponto do gráfico de retenção), mostra só quem da coorte publicou naquele ano. A lista nunca aponta quem deixou de publicar: ausência no evento não é abandono da pesquisa.</dd>
+      <dt>Estreantes e veteranas</dt>
+      <dd>Estreante é quem aparece pela primeira vez dentro do recorte, o que não é a primeira vez na vida: quem publicou antes do primeiro ano do recorte aparece como estreante. Por isso a primeira edição do recorte fica fora das taxas de estreantes e veteranas.</dd>
+      <dt>Voltam depois</dt>
+      <dd>Das pessoas ausentes na edição seguinte, a parte que reaparece em alguma edição posterior. Só vale até a penúltima edição, porque quem falta à última ainda pode voltar. Com trilhas desmarcadas, uma pessoa que publicou em outra trilha conta como ausente.</dd>
+      <dt>Edições</dt>
+      <dd>O SBSC não teve edição em 2018 e 2020, então esses anos não aparecem. Em 2016 e 2017 o SOL traz só os Anais, sem Anais Estendidos. A sede de 2016 (Porto Alegre) segue o site e os Anais do CSBC 2016, porque o texto dos Anais do SBSC daquele ano indica outra cidade. As edições de 2021 e 2022 foram online.</dd>
+      <dt>Sedes e mapa</dt>
+      <dd>A cidade de cada edição segue o texto de apresentação dos Anais no SOL. O contorno do mapa vem de dados do Natural Earth (domínio público), simplificados.</dd>
+      <dt>Fora da contagem</dt>
+      <dd>A seção de abertura da edição de 2023, que não é artigo.</dd>
+      <dt>Fonte</dt>
+      <dd>SBC OpenLib (sol.sbc.org.br), periódicos sbsc e sbsc_estendido, coletados em 09/11/2026.</dd>
+    </dl>
+  </details>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="dash-shim.js"></script>
+<script>
+(function () {
+  const fInt = d3.format(',');
+  const fPct = d3.format('.0%');
+  const fPct1 = d3.format('.1%');
+  const plural = (n, a, b) => `${n} ${n === 1 ? a : b}`;
+  /* linhas de um conjunto de dados, ou null enquanto carrega, falha ou vem vazio */
+  const rowsOf = (id) => { const g = dash.data(id); return g.status === 'ok' && g.data.length ? g.data : null; };
+
+  /* ---------- aparencia: tamanho e tipo de fonte (lembrados neste navegador) ---------- */
+  const sbRaiz = document.querySelector('.sb');
+  const ESCALAS = [0.85, 1, 1.15, 1.3, 1.5];
+  const FAMILIAS = ['padrao', 'arial', 'times', 'mono'];
+  const FAMILIA_ANTIGA = { sans: 'padrao', serif: 'times' };   /* preferencias salvas antes desta mudanca */
+  const graficos = ['c_edicoes', 'c_pessoas', 'c_retencao', 'c_perm', 'c_ultima', 'c_perm_ed', 'c_inst', 'c_origem', 'c_origens', 'c_sede_pessoas'];
+  const TEMAS = ['auto', 'claro', 'escuro'];
+  let ap = { z: 1, f: 'padrao', t: 'auto' };
+  try {
+    const salvo = JSON.parse(localStorage.getItem('sbsc-aparencia') || 'null');
+    if (salvo) salvo.f = FAMILIA_ANTIGA[salvo.f] || salvo.f;
+    if (salvo && salvo.z >= 0 && salvo.z < ESCALAS.length && FAMILIAS.includes(salvo.f)) ap = { t: 'auto', ...salvo };
+    if (!TEMAS.includes(ap.t)) ap.t = 'auto';
+  } catch (e) { /* sem armazenamento: usa o padrao */ }
+
+  /* tema claro/escuro: o painel segue o atributo data-mode do elemento raiz; "Automatico" devolve o valor que a pagina ja tinha */
+  const raiz = document.documentElement;
+  const modoOriginal = raiz.getAttribute('data-mode');
+  function aplicaTema() {
+    if (ap.t === 'claro') raiz.setAttribute('data-mode', 'light');
+    else if (ap.t === 'escuro') raiz.setAttribute('data-mode', 'dark');
+    else if (modoOriginal == null) raiz.removeAttribute('data-mode');
+    else raiz.setAttribute('data-mode', modoOriginal);
+  }
+  /* cores da legenda: vem de dash.colors, que muda com o tema */
+  function pintaLegenda() {
+    document.querySelectorAll('[data-swatch]').forEach((s) => {
+      s.style.setProperty('--sw', s.dataset.swatch === 'm' ? 'var(--cds-chart-muted)' : dash.colors[+s.dataset.swatch]);
+    });
+  }
+  function aplicaAparencia(redesenha) {
+    sbRaiz.style.setProperty('--z', String(ESCALAS[ap.z]));
+    ['arial', 'times', 'mono'].forEach((f) => sbRaiz.classList.toggle('f-' + f, ap.f === f));
+    document.getElementById('z-menos').disabled = ap.z === 0;
+    document.getElementById('z-mais').disabled = ap.z === ESCALAS.length - 1;
+    document.getElementById('f-fam').value = ap.f;
+    document.getElementById('f-tema').value = ap.t;
+    aplicaTema();
+    try { localStorage.setItem('sbsc-aparencia', JSON.stringify(ap)); } catch (e) { /* ignora */ }
+    if (redesenha) graficos.forEach((g) => dash.draw(g));
+  }
+  document.getElementById('z-menos').addEventListener('click', () => { if (ap.z > 0) { ap.z -= 1; aplicaAparencia(true); } });
+  document.getElementById('z-mais').addEventListener('click', () => { if (ap.z < ESCALAS.length - 1) { ap.z += 1; aplicaAparencia(true); } });
+  document.getElementById('z-reset').addEventListener('click', () => { ap = { z: 1, f: 'padrao', t: ap.t }; aplicaAparencia(true); });
+  document.getElementById('f-fam').addEventListener('change', (e) => { ap.f = FAMILIAS.includes(e.target.value) ? e.target.value : 'padrao'; aplicaAparencia(true); });
+  document.getElementById('f-tema').addEventListener('change', (e) => {
+    ap.t = TEMAS.includes(e.target.value) ? e.target.value : 'auto';
+    aplicaAparencia(true);
+    /* as cores das series so mudam depois que o painel reage ao novo tema: repinta e redesenha de novo */
+    setTimeout(() => { pintaLegenda(); graficos.forEach((g) => dash.draw(g)); }, 150);
+  });
+  aplicaAparencia(false);
+  pintaLegenda();
+
+  /* ---------- dados: uma linha por autoria ---------- */
+  let baseCache = { src: null, rows: null };
+  function baseRows() {
+    const g = dash.data('autorias');
+    if (g.status !== 'ok' || !g.data.length) return null;
+    if (baseCache.src !== g.data) {
+      baseCache = {
+        src: g.data,
+        rows: g.data.map((r) => ({
+          pid: r.pessoa_id, nome: r.nome, insts: r.instituicao ? r.instituicao.split(' | ') : [],
+          ano: +r.ano, tipo: r.tipo, trilha: r.trilha, tk: r.tipo + '|' + r.trilha, art: r.artigo_id, origem: r.origem,
+        })),
+      };
+    }
+    return baseCache.rows;
+  }
+
+  /* ---------- modelo: tudo recalculado a partir do recorte (periodo + trilhas) ---------- */
+  let mCache = { key: null, base: null, m: null };
+  function model() {
+    const base = baseRows(); if (!base) return null;
+    const anosAll = [...new Set(base.map((r) => r.ano))].sort((a, b) => a - b);
+    const p = dash.params();
+    let de = +p.de, ate = +p.ate;
+    if (!anosAll.includes(de)) de = anosAll[0];
+    if (!anosAll.includes(ate)) ate = anosAll[anosAll.length - 1];
+    if (de > ate) { const t = de; de = ate; ate = t; }
+    const fora = new Set(Array.isArray(p.fora) ? p.fora : []);
+    const key = [base.length, de, ate, [...fora].sort().join('\u0001')].join('~');
+    if (mCache.key === key && mCache.base === base) return mCache.m;
+
+    const rows = base.filter((r) => r.ano >= de && r.ano <= ate && !fora.has(r.tk));
+    const anos = anosAll.filter((a) => a >= de && a <= ate);
+
+    const mapa = new Map();
+    rows.forEach((r) => {
+      let o = mapa.get(r.pid);
+      if (!o) { o = { id: r.pid, nome: r.nome, anos: new Set(), arts: new Set(), porAno: new Map(), insts: new Map() }; mapa.set(r.pid, o); }
+      o.anos.add(r.ano); o.arts.add(r.art);
+      if (!o.porAno.has(r.ano)) o.porAno.set(r.ano, new Set());
+      o.porAno.get(r.ano).add(r.art);
+      r.insts.forEach((i) => o.insts.set(i, (o.insts.get(i) || 0) + 1));
+    });
+    const pessoas = [...mapa.values()].map((o) => ({
+      ...o, nart: o.arts.size, nanos: o.anos.size, primeiro: Math.min(...o.anos), ultimo: Math.max(...o.anos),
+    }));
+
+    const tipos = ['Anais', 'Anais Estendidos'];
+    const edicoes = anos.map((a) => {
+      const o = { ano: a, aut: 0 };
+      tipos.forEach((t, i) => {
+        const rr = rows.filter((r) => r.ano === a && r.tipo === t);
+        o['t' + i] = new Set(rr.map((r) => r.art)).size; o.aut += rr.length;
+      });
+      return o;
+    });
+    const pessoasAno = anos.map((a) => {
+      const at = pessoas.filter((q) => q.anos.has(a));
+      const nv = at.filter((q) => q.primeiro === a).length;
+      return { ano: a, pessoas: at.length, novas: nv, retornantes: at.length - nv };
+    });
+    const retencao = [];
+    anos.forEach((c) => {
+      const co = pessoas.filter((q) => q.primeiro === c);
+      if (!co.length) return;
+      anos.filter((y) => y >= c).forEach((y) => {
+        const n = co.filter((q) => q.anos.has(y)).length;
+        retencao.push({ coorte: c, ano: y, pessoas: n, tamanho: co.length, pct: n / co.length });
+      });
+    });
+    const permanencia = anos.map((_, i) => ({ n: i + 1, pessoas: pessoas.filter((q) => q.nanos === i + 1).length }));
+    const ultima = anos.map((a) => ({ ano: a, pessoas: pessoas.filter((q) => q.ultimo === a).length }));
+    const im = new Map();
+    rows.forEach((r) => r.insts.forEach((i) => { if (!im.has(i)) im.set(i, new Set()); im.get(i).add(r.pid); }));
+    const inst = [...im.entries()].map(([nome, s]) => {
+      const mm = /\(([^)]+)\)\s*$/.exec(nome);
+      return { instituicao: nome, sigla: mm ? mm[1] : nome, pessoas: s.size };
+    }).sort((a, b) => b.pessoas - a.pessoas);
+
+    const ini = anos[0], fim = anos[anos.length - 1];
+    const c0 = retencao.find((r) => r.coorte === ini && r.ano === fim);
+    const um = permanencia.length ? permanencia[0].pessoas : 0;
+
+    /* permanencia e ausencia: passagem de cada edicao para a seguinte (a edicao e a unidade; anos sem edicao nao entram) */
+    const perm = [];
+    for (let i = 0; i + 1 < anos.length; i++) {
+      const t = { de: anos[i], para: anos[i + 1], n: 0, man: 0, aus: 0, volta: 0, nunca: 0, est: 0, estMan: 0, vet: 0, vetMan: 0, podeVoltar: i + 2 < anos.length };
+      pessoas.forEach((q) => {
+        if (!q.anos.has(anos[i])) return;
+        t.n += 1;
+        const seguinte = q.anos.has(anos[i + 1]);
+        const antes = anos.slice(0, i).some((a) => q.anos.has(a));
+        const depois = anos.slice(i + 2).some((a) => q.anos.has(a));
+        if (seguinte) t.man += 1; else { t.aus += 1; if (depois) t.volta += 1; }
+        if (!seguinte && !depois) t.nunca += 1;
+        if (antes) { t.vet += 1; if (seguinte) t.vetMan += 1; } else { t.est += 1; if (seguinte) t.estMan += 1; }
+      });
+      perm.push(t);
+    }
+    const soma = (ts, f) => ts.reduce((s, t) => s + f(t), 0);
+    const razao = (a, b) => (b ? a / b : null);
+    const semOrigem = perm.slice(1);                       /* a 1a edicao so tem estreantes, por construcao */
+    const volt = perm.filter((t) => t.podeVoltar);         /* "voltar depois" so se mede ate a penultima edicao */
+    const permGeral = razao(soma(perm, (t) => t.man), soma(perm, (t) => t.n));
+
+    const m = {
+      de, ate, fora, anosAll, anos, rows, pessoas, edicoes, pessoasAno, retencao, permanencia, ultima, inst, perm, vazio: !rows.length,
+      tot: {
+        pessoas: pessoas.length, artigos: new Set(rows.map((r) => r.art)).size, autorias: rows.length, instituicoes: im.size,
+        so_um_ano_pct: pessoas.length ? um / pessoas.length : null, ret_ini: c0 ? c0.pct : null, ini, fim,
+        perm_geral: permGeral, aus_geral: permGeral == null ? null : 1 - permGeral,
+        est_perm: razao(soma(semOrigem, (t) => t.estMan), soma(semOrigem, (t) => t.est)),
+        vet_perm: razao(soma(semOrigem, (t) => t.vetMan), soma(semOrigem, (t) => t.vet)),
+        recorrencia: pessoas.length ? pessoas.filter((q) => q.nanos >= 2).length / pessoas.length : null,
+        volta_depois: razao(soma(volt, (t) => t.volta), soma(volt, (t) => t.aus)),
+        nunca_mais: razao(soma(volt, (t) => t.nunca), soma(volt, (t) => t.n)),
+      },
+    };
+    mCache = { key, base, m };
+    return m;
+  }
+
+  dash.draw('num', (el) => {
+    const m = model();
+    const v = m ? m.tot[el.dataset.k] : null;
+    if (v == null || Number.isNaN(v)) { el.textContent = '—'; return; }
+    el.textContent = el.dataset.fmt === 'pct' ? fPct(v) : el.dataset.fmt === 'pct1' ? fPct1(v) : el.dataset.fmt === 'raw' ? String(v) : fInt(v);
+  });
+  dash.onData(() => {
+    const m = model();
+    const lead = document.getElementById('lead-ret');
+    if (lead) lead.hidden = !(m && !m.vazio && m.anos.length > 1);
+  });
+
+  /* ---------- filtros ---------- */
+  const selDe = document.getElementById('f-de');
+  const selAte = document.getElementById('f-ate');
+  function fillYears(sel, quem) {
+    const m = model(); if (!m) return;
+    const sig = m.anosAll.join(',');
+    if (sel._sig !== sig) { sel.replaceChildren(...m.anosAll.map((a) => new Option(String(a), String(a)))); sel._sig = sig; }
+    sel.value = String(quem === 'de' ? m.de : m.ate);
+  }
+  dash.draw('f_de', (sel) => fillYears(sel, 'de'));
+  dash.draw('f_ate', (sel) => fillYears(sel, 'ate'));
+  selDe.addEventListener('change', () => { const d = +selDe.value; dash.setParams({ de: d, ate: Math.max(+selAte.value, d) }); });
+  selAte.addEventListener('change', () => { const a = +selAte.value; dash.setParams({ ate: a, de: Math.min(+selDe.value, a) }); });
+
+  const boxTr = document.getElementById('f-trilhas');
+  dash.draw('f_trilhas', (box) => {
+    const base = baseRows(), m = model();
+    if (!base || !m) { box.replaceChildren(); box._sig = null; return; }
+    const info = new Map();
+    base.forEach((r) => {
+      let o = info.get(r.tk);
+      if (!o) { o = { tipo: r.tipo, nome: r.trilha, arts: new Set() }; info.set(r.tk, o); }
+      if (r.ano >= m.de && r.ano <= m.ate) o.arts.add(r.art);
+    });
+    const sig = [...info.keys()].sort().join('\n');
+    if (box._sig !== sig) {
+      box.replaceChildren();
+      const tipos = [...new Set([...info.values()].map((o) => o.tipo))].sort((a, b) => (a === 'Anais' ? -1 : b === 'Anais' ? 1 : a.localeCompare(b, 'pt')));
+      tipos.forEach((tp) => {
+        const fs = document.createElement('fieldset'); fs.className = 'fgroup';
+        const lg = document.createElement('legend'); lg.textContent = tp; fs.appendChild(lg);
+        [...info.entries()].filter(([, o]) => o.tipo === tp).sort((a, b) => a[1].nome.localeCompare(b[1].nome, 'pt')).forEach(([k, o]) => {
+          const lab = document.createElement('label'); lab.className = 'chk';
+          const inp = document.createElement('input'); inp.type = 'checkbox'; inp.value = k;
+          const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = o.nome;
+          const ct = document.createElement('span'); ct.className = 'ct';
+          lab.append(inp, nm, ct); fs.appendChild(lab);
+        });
+        box.appendChild(fs);
+      });
+      box._sig = sig;
+    }
+    box.querySelectorAll('input').forEach((inp) => {
+      inp.checked = !m.fora.has(inp.value);
+      inp.parentElement.querySelector('.ct').textContent = fInt(info.get(inp.value).arts.size);
+    });
+  });
+  const todasTrilhas = () => [...boxTr.querySelectorAll('input')].map((i) => i.value);
+  boxTr.addEventListener('change', (e) => {
+    if (e.target.type !== 'checkbox') return;
+    dash.setParams({ fora: [...boxTr.querySelectorAll('input')].filter((i) => !i.checked).map((i) => i.value) });
+  });
+  document.getElementById('f-todas').addEventListener('click', () => dash.setParams({ fora: [] }));
+  document.getElementById('f-nenhuma').addEventListener('click', () => dash.setParams({ fora: todasTrilhas() }));
+  document.getElementById('f-reset').addEventListener('click', () => dash.resetParams());
+
+  /* ---------- helpers de grafico ---------- */
+  function tipFor(el) {
+    const t = document.createElement('div');
+    t.className = 'tip'; t.hidden = true; el.appendChild(t);
+    return {
+      show(title, lines, ev) {
+        t.replaceChildren();
+        const h = document.createElement('div'); h.className = 'tip-h'; h.textContent = title; t.appendChild(h);
+        lines.forEach((l) => {
+          const d = document.createElement('div'); d.className = 'tip-l';
+          if (l.color) { const s = document.createElement('i'); s.style.background = l.color; d.appendChild(s); }
+          d.appendChild(document.createTextNode(l.text)); t.appendChild(d);
+        });
+        t.hidden = false;
+        const b = el.getBoundingClientRect();
+        let x = ev.clientX - b.left + 12, y = ev.clientY - b.top + 12;
+        if (x + t.offsetWidth > b.width) x = ev.clientX - b.left - t.offsetWidth - 12;
+        if (y + t.offsetHeight > b.height) y = ev.clientY - b.top - t.offsetHeight - 12;
+        t.style.left = Math.max(0, x) + 'px'; t.style.top = Math.max(0, y) + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  }
+  function setup(el, h) {
+    el.replaceChildren();
+    const w = Math.max(240, el.clientWidth);
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img');
+    return { svg, w, tip: tipFor(el) };
+  }
+  function measure(svg, labels) {
+    const t = svg.append('text').style('visibility', 'hidden');
+    let mx = 0;
+    labels.forEach((l) => { t.text(l); mx = Math.max(mx, t.node().getComputedTextLength()); });
+    t.remove();
+    return Math.ceil(mx);
+  }
+  function aviso(el, msg) {
+    el.replaceChildren(); el.classList.remove('dash-skeleton');
+    const p = document.createElement('p'); p.className = 'empty'; p.textContent = msg; el.appendChild(p);
+  }
+  /* corpo comum de cada grafico: espera os dados, trata recorte vazio e minimo de anos */
+  function chart(name, minAnos, fn) {
+    dash.draw(name, (el) => {
+      const m = model();
+      if (!m) { el.replaceChildren(); el.classList.toggle('dash-skeleton', dash.data('autorias').status === 'loading'); return; }
+      el.classList.remove('dash-skeleton');
+      if (m.vazio) { aviso(el, 'Nenhum artigo neste recorte.'); return; }
+      if (m.anos.length < minAnos) { aviso(el, 'Escolha pelo menos dois anos para ver este gráfico.'); return; }
+      fn(el, m);
+    });
+  }
+
+  /* colunas (simples ou empilhadas) */
+  function columns(el, rows, xKey, xLabel, series, tipTitle, extra) {
+    const h = 240;
+    const { svg, w, tip } = setup(el, h);
+    const total = (d) => d3.sum(series, (s) => d[s.key]);
+    const yMax = d3.max(rows, total) || 1;
+    const y0 = d3.scaleLinear([0, yMax], [h - 28, 12]).nice();
+    const ticks = y0.ticks(4);
+    const left = measure(svg, ticks.map(fInt)) + 14;
+    const mg = { t: 12, r: 8, b: 28, l: left };
+    const y = y0.range([h - mg.b, mg.t]);
+    const x = d3.scaleBand(rows.map((d) => d[xKey]), [mg.l, w - mg.r]).padding(0.3);
+    const bw = Math.min(x.bandwidth(), 40);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('class', 'grid-l').attr('x1', mg.l).attr('x2', w - mg.r).attr('y1', y).attr('y2', y);
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', mg.l - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text(fInt);
+    svg.append('line').attr('class', 'axis-l').attr('x1', mg.l).attr('x2', w - mg.r).attr('y1', y(0)).attr('y2', y(0));
+    svg.append('g').selectAll('text').data(rows).join('text').attr('x', (d) => x(d[xKey]) + x.bandwidth() / 2).attr('y', h - 8).attr('text-anchor', 'middle').text((d) => xLabel(d[xKey]));
+    rows.forEach((d) => {
+      let acc = 0;
+      series.forEach((s) => {
+        const v = d[s.key]; const from = acc; acc += v;
+        if (v > 0) svg.append('rect').attr('x', x(d[xKey]) + (x.bandwidth() - bw) / 2).attr('width', bw).attr('y', y(acc)).attr('height', y(from) - y(acc)).style('fill', s.color);
+      });
+    });
+    svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (d) => x(d[xKey]) - x.step() * 0.15).attr('width', x.step()).attr('y', mg.t).attr('height', h - mg.t - mg.b).attr('fill', 'transparent')
+      .on('mousemove', (ev, d) => {
+        const ativas = series.filter((s) => d[s.key] > 0);
+        const linhasSerie = (ativas.length ? ativas : series).map((s) => ({ color: s.color, text: `${s.label}: ${fInt(d[s.key])}` }));
+        tip.show(tipTitle(d), [...linhasSerie, ...(extra ? extra(d) : [])], ev);
+      })
+      .on('mouseleave', () => tip.hide());
+  }
+
+  /* ---------- graficos ---------- */
+  chart('c_edicoes', 1, (el, m) => {
+    columns(el, m.edicoes, 'ano', String, [
+      { key: 't0', label: 'Anais', color: dash.colors[0] },
+      { key: 't1', label: 'Anais Estendidos', color: dash.colors[1] },
+    ], (d) => `Edição ${d.ano}`, (d) => [{ text: `Autorias: ${fInt(d.aut)}` }]);
+  });
+
+  chart('c_pessoas', 1, (el, m) => {
+    columns(el, m.pessoasAno, 'ano', String, [
+      { key: 'novas', label: 'Novas no recorte', color: dash.colors[0] },
+      { key: 'retornantes', label: 'Já tinham publicado antes', color: dash.colors[2] },
+    ], (d) => `${d.ano}: ${fInt(d.pessoas)} pessoas`);
+  });
+
+  /* crescimento (%) de cada edicao em relacao a anterior: novas e ja tinham publicado antes */
+  chart('c_cresc', 2, (el, m) => {
+    const h = 200;
+    const { svg, w, tip } = setup(el, h);
+    const fVar = d3.format('+.1%');
+    const cresc = (a, b) => (a > 0 ? b / a - 1 : null);
+    const rows = m.pessoasAno.map((d, i) => {
+      const p = i ? m.pessoasAno[i - 1] : null;
+      return { ano: d.ano, novas: d.novas, ret: d.retornantes, pN: p && p.novas, pR: p && p.retornantes,
+        cNovas: p ? cresc(p.novas, d.novas) : null, cRet: p ? cresc(p.retornantes, d.retornantes) : null };
+    });
+    const series = [
+      { key: 'cNovas', label: 'Novas no recorte', color: dash.colors[0], cur: 'novas', prev: 'pN' },
+      { key: 'cRet', label: 'Já tinham publicado antes', color: dash.colors[2], cur: 'ret', prev: 'pR' },
+    ];
+    const vals = rows.flatMap((d) => series.map((s) => d[s.key])).filter((v) => v !== null);
+    if (!vals.length) { aviso(el, 'Sem base de comparação neste recorte.'); return; }
+    const y0 = d3.scaleLinear([Math.min(0, d3.min(vals)), Math.max(0, d3.max(vals))], [h - 28, 12]).nice();
+    const ticks = y0.ticks(4);
+    const fTick = d3.format('+.0%');
+    const left = measure(svg, ticks.map((t) => (t === 0 ? '0%' : fTick(t)))) + 14;
+    const mg = { t: 12, r: 8, b: 28, l: left };
+    const y = y0.range([h - mg.b, mg.t]);
+    const x = d3.scaleBand(rows.map((d) => d.ano), [mg.l, w - mg.r]).padding(0.3);
+    const cx = (d) => x(d.ano) + x.bandwidth() / 2;
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('class', 'grid-l').attr('x1', mg.l).attr('x2', w - mg.r).attr('y1', y).attr('y2', y);
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', mg.l - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text((t) => (t === 0 ? '0%' : fTick(t)));
+    svg.append('line').attr('class', 'axis-l').attr('x1', mg.l).attr('x2', w - mg.r).attr('y1', y(0)).attr('y2', y(0));
+    svg.append('g').selectAll('text').data(rows).join('text').attr('x', cx).attr('y', h - 8).attr('text-anchor', 'middle').text((d) => String(d.ano));
+    series.forEach((s) => {
+      const linha = d3.line().defined((d) => d[s.key] !== null).x(cx).y((d) => y(d[s.key]));
+      svg.append('path').attr('d', linha(rows)).attr('fill', 'none').style('stroke', s.color).attr('stroke-width', 2.2).attr('stroke-linejoin', 'round');
+      svg.append('g').selectAll('circle').data(rows.filter((d) => d[s.key] !== null)).join('circle').attr('cx', cx).attr('cy', (d) => y(d[s.key])).attr('r', 3.6).style('fill', s.color);
+    });
+    svg.append('g').selectAll('rect').data(rows.slice(1)).join('rect').attr('x', (d) => x(d.ano) - x.step() * 0.15).attr('width', x.step()).attr('y', mg.t).attr('height', h - mg.t - mg.b).attr('fill', 'transparent')
+      .on('mousemove', (ev, d) => {
+        const i = rows.indexOf(d);
+        tip.show(`${rows[i - 1].ano} → ${d.ano}`, series.map((s) => ({
+          color: s.color,
+          text: d[s.key] === null ? `${s.label}: sem base (0 na edição anterior)` : `${s.label}: ${fVar(d[s.key])} (${fInt(d[s.prev])} → ${fInt(d[s.cur])})`,
+        })), ev);
+      })
+      .on('mouseleave', () => tip.hide());
+  });
+
+  chart('c_perm', 1, (el, m) => {
+    columns(el, m.permanencia, 'n', String, [{ key: 'pessoas', label: 'Pessoas', color: dash.colors[0] }], (d) => plural(d.n, 'ano', 'anos'));
+  });
+
+  chart('c_ultima', 1, (el, m) => {
+    columns(el, m.ultima, 'ano', String, [{ key: 'pessoas', label: 'Pessoas', color: dash.colors[3] }], (d) => `Último ano: ${d.ano}`);
+  });
+
+  /* coortes do recorte (ordem fixa: a cor de cada uma nao muda ao ocultar outras) */
+  const coortesDe = (m) => [...new Set(m.retencao.map((d) => d.coorte))].sort((a, b) => a - b);
+  const coortesOcultas = () => new Set((dash.params().cfora || []).map(Number));
+
+  const boxCo = document.getElementById('f-coortes');
+  dash.draw('f_coortes', (box) => {
+    const m = model();
+    if (!m) { box.replaceChildren(); box._sig = null; return; }
+    const todas = coortesDe(m);
+    const tam = new Map(m.retencao.map((r) => [r.coorte, r.tamanho]));
+    const sig = todas.join(',');
+    if (box._sig !== sig) {
+      box.replaceChildren();
+      todas.forEach((c, i) => {
+        const lab = document.createElement('label');
+        const inp = document.createElement('input'); inp.type = 'checkbox'; inp.value = String(c);
+        const sw = document.createElement('i'); sw.style.background = dash.colors[i % dash.colors.length];
+        const nm = document.createElement('span'); nm.textContent = String(c);
+        const ct = document.createElement('span'); ct.className = 'ct';
+        lab.append(inp, sw, nm, ct); box.appendChild(lab);
+      });
+      box._sig = sig;
+    }
+    const ocultas = coortesOcultas();
+    box.querySelectorAll('input').forEach((inp) => {
+      inp.checked = !ocultas.has(+inp.value);
+      inp.parentElement.querySelector('.ct').textContent = fInt(tam.get(+inp.value) || 0);
+    });
+  });
+  boxCo.addEventListener('change', (e) => {
+    if (e.target.type !== 'checkbox') return;
+    dash.setParams({ cfora: [...boxCo.querySelectorAll('input')].filter((i) => !i.checked).map((i) => +i.value) });
+  });
+  document.getElementById('c-todas').addEventListener('click', () => dash.setParams({ cfora: [] }));
+  document.getElementById('c-nenhuma').addEventListener('click', () => dash.setParams({ cfora: [...boxCo.querySelectorAll('input')].map((i) => +i.value) }));
+
+  chart('c_retencao', 2, (el, m) => {
+    const caixa = el.closest('.qc');
+    const h = caixa && caixa.clientWidth >= 704 ? 620 : 380;
+    el.style.minHeight = h + 'px';
+    const todas = coortesDe(m);
+    const ocultas = coortesOcultas();
+    const coortes = todas.filter((c) => !ocultas.has(c));
+    if (!coortes.length) { aviso(el, 'Marque ao menos uma coorte para ver as linhas.'); return; }
+    const rows = m.retencao.filter((d) => coortes.includes(d.coorte));
+    const { svg, w, tip } = setup(el, h);
+    const anos = m.anos;
+    const ticks = [0, 0.25, 0.5, 0.75, 1];
+    const left = measure(svg, ticks.map(fPct)) + 14;
+    const right = measure(svg, coortes.map((c) => `Coorte ${c}`)) + 14;
+    const mg = { t: 14, r: right, b: 28, l: left };
+    const x = d3.scalePoint(anos, [mg.l + 8, w - mg.r]);
+    const y = d3.scaleLinear([0, 1], [h - mg.b, mg.t]);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('class', 'grid-l').attr('x1', mg.l).attr('x2', w - mg.r + 8).attr('y1', y).attr('y2', y);
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', mg.l - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text(fPct);
+    svg.append('g').selectAll('text').data(anos).join('text').attr('x', x).attr('y', h - 8).attr('text-anchor', 'middle').text(String);
+    const line = d3.line().x((d) => x(d.ano)).y((d) => y(d.pct));
+    const pts = [];
+    const ends = [];
+    coortes.forEach((c, i) => {
+      const dd = rows.filter((d) => d.coorte === c).sort((a, b) => a.ano - b.ano);
+      const cor = dash.colors[todas.indexOf(c) % dash.colors.length];
+      if (dd.length > 1) svg.append('path').attr('d', line(dd)).attr('fill', 'none').style('stroke', cor).attr('stroke-width', 2).attr('stroke-linecap', 'round').attr('stroke-linejoin', 'round');
+      dd.forEach((d) => { svg.append('circle').attr('cx', x(d.ano)).attr('cy', y(d.pct)).attr('r', 3).style('fill', cor); pts.push({ d, cor }); });
+      ends.push({ c, cor, y: y(dd[dd.length - 1].pct) });
+    });
+    ends.sort((a, b) => a.y - b.y);
+    const gap = 14, lim = h - mg.b;
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < gap) ends[i].y = ends[i - 1].y + gap;
+    for (let i = ends.length - 1; i >= 0; i--) {
+      const topo = i === ends.length - 1 ? lim : ends[i + 1].y - gap;
+      if (ends[i].y > topo) ends[i].y = topo;
+    }
+    svg.append('g').selectAll('text').data(ends).join('text').attr('x', w - mg.r + 12).attr('y', (e) => e.y).attr('dy', '0.32em').style('fill', (e) => e.cor).text((e) => `Coorte ${e.c}`);
+    svg.append('rect').attr('x', mg.l).attr('y', mg.t).attr('width', w - mg.l).attr('height', h - mg.t - mg.b).attr('fill', 'transparent')
+      .on('mousemove', (ev) => {
+        const [mx, my] = d3.pointer(ev);
+        const best = d3.least(pts, (p) => Math.hypot(x(p.d.ano) - mx, y(p.d.pct) - my));
+        if (!best || Math.hypot(x(best.d.ano) - mx, y(best.d.pct) - my) > 40) { tip.hide(); return; }
+        const d = best.d;
+        tip.show(`Coorte ${d.coorte} em ${d.ano}`, [{ color: best.cor, text: `${fPct(d.pct)} (${fInt(d.pessoas)} de ${fInt(d.tamanho)})` }, { text: 'Clique para ver quem publicou' }], ev);
+      })
+      .on('click', (ev) => {
+        /* abre a lista de pessoas: coorte escolhida + ano clicado */
+        const [mx, my] = d3.pointer(ev);
+        const best = d3.least(pts, (p) => Math.hypot(x(p.d.ano) - mx, y(p.d.pct) - my));
+        if (!best || Math.hypot(x(best.d.ano) - mx, y(best.d.pct) - my) > 40) return;
+        dash.setParams({ coorteVer: best.d.coorte, anoVer: best.d.ano });
+        const alvo = document.getElementById('membros');
+        if (alvo && alvo.scrollIntoView) alvo.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      })
+      .style('cursor', 'pointer')
+      .on('mouseleave', () => tip.hide());
+  });
+
+  /* ---------- pessoas de cada coorte: so os anos em que publicaram, em ordem alfabetica ---------- */
+  let queryCoorte = '';
+  const coorteEscolhida = (m) => {
+    const cs = coortesDe(m), p = +dash.params().coorteVer;
+    return cs.includes(p) ? p : (cs.length ? cs[0] : null);
+  };
+  dash.draw('f_coorte_ver', (sel) => {
+    const m = model(); if (!m) { sel.replaceChildren(); sel._sig = null; return; }
+    const cs = coortesDe(m);
+    const tam = new Map(m.retencao.map((r) => [r.coorte, r.tamanho]));
+    const sig = cs.map((c) => `${c}:${tam.get(c)}`).join(',');
+    if (sel._sig !== sig) {
+      sel.replaceChildren(...cs.map((c) => new Option(`${c} · ${fInt(tam.get(c))} pessoas`, String(c))));
+      sel._sig = sig;
+    }
+    const e = coorteEscolhida(m);
+    if (e != null) sel.value = String(e);
+  });
+  document.getElementById('f-coorte-ver').addEventListener('change', (e) => dash.setParams({ coorteVer: +e.target.value, anoVer: null }));
+
+  /* ano de publicacao escolhido na lista (null = qualquer ano); so vale a partir do ano de entrada da coorte */
+  const anosDaCoorte = (m, e) => m.anos.filter((a) => a >= e);
+  const anoVerDe = (m) => {
+    const e = coorteEscolhida(m); if (e == null) return null;
+    const p = dash.params().anoVer;
+    return p != null && anosDaCoorte(m, e).includes(+p) ? +p : null;
+  };
+  dash.draw('f_ano_ver', (sel) => {
+    const m = model(); if (!m) { sel.replaceChildren(); sel._sig = null; return; }
+    const e = coorteEscolhida(m);
+    if (e == null) { sel.replaceChildren(); sel._sig = null; return; }
+    const anos = anosDaCoorte(m, e), sig = `${e}|${anos.join(',')}`;
+    if (sel._sig !== sig) {
+      sel.replaceChildren(new Option('Qualquer ano', ''), ...anos.map((a) => new Option(String(a), String(a))));
+      sel._sig = sig;
+    }
+    const a = anoVerDe(m);
+    sel.value = a == null ? '' : String(a);
+  });
+  document.getElementById('f-ano-ver').addEventListener('change', (e) => dash.setParams({ anoVer: e.target.value ? +e.target.value : null }));
+  document.getElementById('q-coorte').addEventListener('input', (e) => {
+    queryCoorte = e.target.value;
+    dash.draw('tbody_coorte'); dash.draw('coorte_count');
+  });
+  const PRES_SLOT = 40, PRES_H = 26, PRES_R = 10;
+  const presX = (i) => i * PRES_SLOT + PRES_SLOT / 2;
+  const membrosDa = (m) => {
+    const e = coorteEscolhida(m); if (e == null) return null;
+    const q = queryCoorte.trim().toLowerCase();
+    const ano = anoVerDe(m);
+    const daCoorte = m.pessoas.filter((p) => p.primeiro === e);
+    /* so quem publicou no ano escolhido (informacao positiva); sem ano, a coorte inteira */
+    const lista = daCoorte.filter((p) => ano == null || p.anos.has(ano)).map((p) => {
+      let top = '', n = 0;
+      p.insts.forEach((c, i) => { if (c > n) { n = c; top = i; } });
+      return { nome: p.nome, inst: top, porAno: p.porAno };
+    });
+    const f = q ? lista.filter((d) => d.nome.toLowerCase().includes(q) || d.inst.toLowerCase().includes(q)) : lista;
+    f.sort((a, b) => a.nome.localeCompare(b.nome, 'pt'));
+    return { coorte: e, ano, tamanho: daCoorte.length, total: lista.length, rows: f };
+  };
+  dash.draw('coorte_count', (el) => {
+    const m = model(), r = m ? membrosDa(m) : null;
+    if (!r) { el.textContent = '—'; return; }
+    el.textContent = `Coorte ${r.coorte}${r.ano ? ` em ${r.ano}` : ''}: ${fInt(r.rows.length)} de ${fInt(r.total)} pessoas${r.ano ? ` (coorte de ${fInt(r.tamanho)})` : ''}`;
+  });
+  dash.draw('tbody_coorte', (tb) => {
+    tb.replaceChildren();
+    const m = model(), r = m ? membrosDa(m) : null; if (!r) return;
+    const frag = document.createDocumentFragment();
+    const anos = anosDaCoorte(m, r.coorte), cor = dash.colors[0];
+    r.rows.forEach((d) => {
+      const tr = document.createElement('tr');
+      [d.nome, d.inst].forEach((v) => { const td = document.createElement('td'); td.textContent = v; tr.appendChild(td); });
+      /* matriz de presenca: uma bolinha por edicao, da entrada da coorte ao fim do recorte */
+      const td = document.createElement('td'); td.className = 'pres';
+      const pub = anos.filter((a) => d.porAno.has(a));
+      const svg = d3.select(td).append('svg').attr('width', anos.length * PRES_SLOT).attr('height', PRES_H).attr('role', 'img')
+        .attr('aria-label', 'Publicou em ' + pub.map((a) => `${a} (${plural(d.porAno.get(a).size, 'artigo', 'artigos')})`).join(', '));
+      if (pub.length > 1) {
+        svg.append('line').attr('class', 'elo').attr('x1', presX(anos.indexOf(pub[0]))).attr('x2', presX(anos.indexOf(pub[pub.length - 1])))
+          .attr('y1', PRES_H / 2).attr('y2', PRES_H / 2).style('stroke', cor);
+      }
+      anos.forEach((a, i) => {
+        const n = d.porAno.has(a) ? d.porAno.get(a).size : 0;
+        const g = svg.append('g');
+        g.append('title').text(n ? `${a}: ${plural(n, 'artigo', 'artigos')}` : `${a}: sem publicação no SBSC`);
+        const c = g.append('circle').attr('cx', presX(i)).attr('cy', PRES_H / 2).attr('r', PRES_R);
+        if (n) {
+          c.style('fill', cor);
+          g.append('text').attr('class', 'n').attr('x', presX(i)).attr('y', PRES_H / 2).attr('dy', '0.35em').attr('text-anchor', 'middle').text(n);
+        } else c.attr('class', 'vazia').style('fill', 'var(--color-panel)');
+      });
+      tr.appendChild(td);
+      frag.appendChild(tr);
+    });
+    tb.appendChild(frag);
+  });
+  /* cabecalho da matriz: os anos, alinhados com as bolinhas */
+  dash.draw('th_coorte_anos', (el) => {
+    el.replaceChildren();
+    const m = model(), e = m ? coorteEscolhida(m) : null; if (e == null) return;
+    const anos = anosDaCoorte(m, e);
+    const svg = d3.select(el).append('svg').attr('width', anos.length * PRES_SLOT).attr('height', 16).attr('aria-hidden', 'true');
+    svg.selectAll('text').data(anos).join('text').attr('x', (_, i) => presX(i)).attr('y', 12).attr('text-anchor', 'middle').text(String);
+  });
+
+  /* ---------- permanencia por passagem de edicao: barras agrupadas (geral, estreantes, veteranas) ---------- */
+  const serPerm = () => [
+    { rot: 'Geral', cor: dash.colors[0], n: (t) => t.n, k: (t) => t.man },
+    { rot: 'Estreantes', cor: dash.colors[1], n: (t) => t.est, k: (t) => t.estMan },
+    { rot: 'Veteranas', cor: dash.colors[2], n: (t) => t.vet, k: (t) => t.vetMan },
+  ];
+  chart('c_perm_ed', 2, (el, m) => {
+    const rows = [{ de: m.anos[0], para: null, inicio: true }].concat(m.perm), h = Math.round(Math.max(240, el.clientWidth) * 0.75);
+    const { svg, w, tip } = setup(el, h);
+    const ticks = [0, 0.2, 0.4, 0.6];
+    const left = measure(svg, ticks.map(fPct)) + 14;
+    const mg = { t: 12, r: 8, b: 28, l: left };
+    const x = d3.scaleBand(rows.map((t) => t.de), [mg.l, w - mg.r]).padding(0.22);
+    const y = d3.scaleLinear([0, 0.6], [h - mg.b, mg.t]);
+    svg.append('g').selectAll('line').data(ticks).join('line').attr('class', 'grid-l').attr('x1', mg.l).attr('x2', w - mg.r).attr('y1', y).attr('y2', y);
+    svg.append('g').selectAll('text').data(ticks).join('text').attr('x', mg.l - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text(fPct);
+    svg.append('line').attr('class', 'axis-l').attr('x1', mg.l).attr('x2', w - mg.r).attr('y1', y(0)).attr('y2', y(0));
+    const comprido = x.bandwidth() >= 72;
+    svg.append('g').selectAll('text').data(rows).join('text').attr('x', (t) => x(t.de) + x.bandwidth() / 2).attr('y', h - 8).attr('text-anchor', 'middle')
+      .text((t) => { const curto = x.bandwidth() < 40; if (t.inicio) return curto ? `'${String(t.de).slice(2)}` : String(t.de); return curto ? `'${String(t.para).slice(2)}` : String(t.para); });
+    const series = serPerm();
+    const bw = x.bandwidth() / series.length;
+    rows.forEach((t) => series.forEach((s, j) => {
+      if (!s.n(t)) return;                                  /* sem pessoas nesse grupo: sem barra */
+      const v = s.k(t) / s.n(t);
+      svg.append('rect').attr('x', x(t.de) + j * bw + 1).attr('width', Math.max(2, bw - 2)).attr('y', y(v)).attr('height', y(0) - y(v)).attr('rx', 2).style('fill', s.cor);
+      svg.append('text').attr('x', x(t.de) + j * bw + bw / 2).attr('y', y(v) - 4).attr('text-anchor', 'middle').attr('font-size', 10).attr('fill', 'currentColor').text(Math.round(100 * v));
+    }));
+    svg.append('g').selectAll('rect').data(rows.filter((t) => !t.inicio)).join('rect').attr('x', (t) => x(t.de) - x.step() * 0.11).attr('width', x.step()).attr('y', mg.t).attr('height', h - mg.t - mg.b).attr('fill', 'transparent')
+      .on('mousemove', (ev, t) => tip.show(`Passagem ${t.de} → ${t.para}`, series.map((s) => ({
+        color: s.cor, text: s.n(t) ? `${s.rot}: ${fPct1(s.k(t) / s.n(t))} (${fInt(s.k(t))} de ${fInt(s.n(t))})` : `${s.rot}: sem pessoas`,
+      })), ev))
+      .on('mouseleave', () => tip.hide());
+  });
+
+
+  chart('c_inst', 1, (el, m) => {
+    const rows = m.inst.slice(0, 12);
+    const rh = 24, h = rows.length * rh + 12;
+    const { svg, w, tip } = setup(el, h);
+    const left = measure(svg, rows.map((d) => d.sigla)) + 12;
+    const right = measure(svg, rows.map((d) => fInt(d.pessoas))) + 10;
+    const x = d3.scaleLinear([0, d3.max(rows, (d) => d.pessoas)], [left, w - right]);
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d, i) => `translate(0,${i * rh + 6})`);
+    g.append('text').attr('x', left - 8).attr('y', rh / 2).attr('dy', '0.32em').attr('text-anchor', 'end').attr('class', 'strong').text((d) => d.sigla);
+    g.append('rect').attr('x', left).attr('y', 3).attr('height', rh - 8).attr('width', (d) => x(d.pessoas) - left).attr('rx', 2).style('fill', dash.colors[0]);
+    g.append('text').attr('x', (d) => x(d.pessoas) + 6).attr('y', rh / 2).attr('dy', '0.32em').text((d) => fInt(d.pessoas));
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', w).attr('height', rh).attr('fill', 'transparent')
+      .on('mousemove', (ev, d) => tip.show(d.instituicao, [{ color: dash.colors[0], text: `${fInt(d.pessoas)} pessoas` }], ev))
+      .on('mouseleave', () => tip.hide());
+    el.style.minHeight = h + 'px';
+  });
+
+  /* ---------- sedes das edicoes: mapa, grafico por regiao e tabela ---------- */
+  const REGIOES = ['Sudeste', 'Nordeste', 'Norte', 'Sul', 'Centro-Oeste', 'Online'];
+  const corRegiao = (r) => (r === 'Online' ? 'var(--cds-chart-muted)' : dash.colors[Math.max(0, REGIOES.indexOf(r)) % dash.colors.length]);
+  const sedesDe = (m) => {
+    const g = rowsOf('sedes'); if (!g) return null;
+    return g.map((r) => ({
+      ano: +r.ano, cidade: r.cidade, uf: r.uf, regiao: r.regiao, formato: r.formato,
+      lat: r.lat === '' ? null : +r.lat, lon: r.lon === '' ? null : +r.lon,
+    })).filter((s) => s.ano >= m.de && s.ano <= m.ate).sort((a, b) => a.ano - b.ano);
+  };
+  const metricasAno = (m) => {
+    const o = new Map();
+    m.edicoes.forEach((e) => o.set(e.ano, { artigos: e.t0 + e.t1, autorias: e.aut, pessoas: 0 }));
+    m.pessoasAno.forEach((p) => { const x = o.get(p.ano) || { artigos: 0, autorias: 0 }; x.pessoas = p.pessoas; o.set(p.ano, x); });
+    return o;
+  };
+  const esperando = (el, ids) => {
+    el.replaceChildren();
+    if (ids.some((i) => dash.data(i).status === 'loading')) el.classList.add('dash-skeleton');
+    else aviso(el, 'Não foi possível carregar os dados deste gráfico.');
+  };
+
+  dash.draw('sedes_online', (el) => {
+    const m = model(); const s = m ? sedesDe(m) : null;
+    if (!s) { el.textContent = '—'; return; }
+    const on = s.filter((x) => x.lat == null).map((x) => x.ano);
+    el.textContent = on.length ? on.join(', ') : 'nenhuma no período';
+  });
+
+  /* ---------- de onde vem as pessoas de cada edicao: mapa de fluxos ate o estado-sede ---------- */
+  const LON = [-74.5, -33.5], LAT = [-34.5, 5.8];
+  const KX = Math.cos((-14 * Math.PI) / 180);
+  const alturaMapa = (W) => Math.round((W * (LAT[1] - LAT[0])) / ((LON[1] - LON[0]) * KX));
+  const NOME_ORIGEM = { EXT: 'Exterior', '?': 'Não identificado' };
+
+  let aneisCache = { src: null, aneis: null };
+  const aneisDe = (est) => {
+    if (aneisCache.src !== est) {
+      aneisCache = {
+        src: est,
+        aneis: est.map((r) => ({
+          uf: r.uf, nome: r.nome, regiao: r.regiao,
+          pts: r.pontos.split(' ').map((s) => { const p = s.split(','); return [+p[0], +p[1]]; }),
+        })),
+      };
+    }
+    return aneisCache.aneis;
+  };
+  /* centroide do maior anel de cada estado: de la saem as setas */
+  const centroAnel = (pts) => {
+    let a = 0, cx = 0, cy = 0;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const f = pts[i][0] * pts[i + 1][1] - pts[i + 1][0] * pts[i][1];
+      a += f; cx += (pts[i][0] + pts[i + 1][0]) * f; cy += (pts[i][1] + pts[i + 1][1]) * f;
+    }
+    a /= 2;
+    if (Math.abs(a) < 1e-9) return null;
+    return { lon: cx / (6 * a), lat: cy / (6 * a), area: Math.abs(a) };
+  };
+  let centroCache = { src: null, mapa: null };
+  const centroidesDe = (est) => {
+    if (centroCache.src !== est) {
+      const mapa = new Map();
+      aneisDe(est).forEach((r) => {
+        const c = centroAnel(r.pts);
+        if (c && (!mapa.get(r.uf) || c.area > mapa.get(r.uf).area)) mapa.set(r.uf, { ...c, nome: r.nome, regiao: r.regiao });
+      });
+      centroCache = { src: est, mapa };
+    }
+    return centroCache.mapa;
+  };
+
+  /* sedes por ano e ano escolhido (por padrao, o mais recente) */
+  const edicoesTodas = () => {
+    const g = rowsOf('sedes'); if (!g) return null;
+    return g.map((r) => ({
+      ano: +r.ano, cidade: r.cidade, uf: r.uf, regiao: r.regiao,
+      lat: r.lat === '' ? null : +r.lat, lon: r.lon === '' ? null : +r.lon,
+    })).sort((a, b) => a.ano - b.ano);
+  };
+  const anoEscolhido = (lista) => {
+    const p = +dash.params().anoMapa;
+    return lista.some((s) => s.ano === p) ? p : lista[lista.length - 1].ano;
+  };
+  /* pessoas distintas do ano por estado de origem (a primeira instituicao de cada autor); respeita as trilhas marcadas */
+  function origensDo(ano) {
+    const base = baseRows(); if (!base) return null;
+    const fora = new Set(Array.isArray(dash.params().fora) ? dash.params().fora : []);
+    const pessoa = new Map();
+    base.forEach((r) => { if (r.ano === ano && !fora.has(r.tk) && !pessoa.has(r.pid)) pessoa.set(r.pid, r.origem || '?'); });
+    const cont = new Map();
+    pessoa.forEach((uf) => cont.set(uf, (cont.get(uf) || 0) + 1));
+    return { total: pessoa.size, cont };
+  }
+  /* tudo o que os graficos de origem precisam; null enquanto os dados carregam */
+  function contextoOrigem() {
+    const estados = rowsOf('estados'), lista = edicoesTodas();
+    if (!estados || !lista || !lista.length || !baseRows()) return null;
+    const ano = anoEscolhido(lista), sede = lista.find((s) => s.ano === ano);
+    return { estados, lista, ano, sede, dados: origensDo(ano), cent: centroidesDe(estados) };
+  }
+  const espera = (el) => {
+    el.replaceChildren();
+    el.classList.toggle('dash-skeleton', ['autorias', 'sedes', 'estados'].some((i) => dash.data(i).status === 'loading'));
+  };
+
+  /* ---------- lista de anos (escolha unica; comeca no mais recente) ---------- */
+  const boxAno = document.getElementById('f-anomapa');
+  dash.draw('f_anomapa', (box) => {
+    const lista = edicoesTodas();
+    if (!lista || !lista.length) { box.replaceChildren(); box._sig = null; return; }
+    const sig = lista.map((s) => `${s.ano}${s.cidade}`).join('|');
+    if (box._sig !== sig) {
+      box.replaceChildren();
+      lista.slice().reverse().forEach((s) => {
+        const lab = document.createElement('label');
+        const inp = document.createElement('input'); inp.type = 'radio'; inp.name = 'anomapa'; inp.value = String(s.ano);
+        const nm = document.createElement('span'); nm.textContent = String(s.ano);
+        const ct = document.createElement('span'); ct.className = 'ct'; ct.textContent = s.lat == null ? 'online' : `${s.cidade}/${s.uf}`;
+        lab.append(inp, nm, ct); box.appendChild(lab);
+      });
+      box._sig = sig;
+    }
+    const sel = anoEscolhido(lista);
+    box.querySelectorAll('input').forEach((inp) => { inp.checked = +inp.value === sel; });
+  });
+  boxAno.addEventListener('change', (e) => { if (e.target.type === 'radio') dash.setParams({ anoMapa: +e.target.value }); });
+
+  /* ---------- resumo em uma frase ---------- */
+  dash.draw('o_resumo', (el) => {
+    const c = contextoOrigem();
+    if (!c || !c.dados) { el.textContent = ''; return; }
+    const { dados, sede, ano } = c;
+    if (!dados.total) { el.textContent = `Sem autorias em ${ano} com as trilhas marcadas.`; return; }
+    const n = (k) => dados.cont.get(k) || 0;
+    const ext = n('EXT'), desc = n('?');
+    const extra = `${ext ? `, ${fInt(ext)} do exterior` : ''}${desc ? `, ${fInt(desc)} sem estado identificado` : ''}`;
+    if (!sede || sede.lat == null) {
+      el.textContent = `${fInt(dados.total)} pessoas em ${ano} (edição online, sem estado-sede). Os círculos mostram quantas vieram de cada estado${extra}.`;
+      return;
+    }
+    const local = n(sede.uf), outros = dados.total - local - ext - desc;
+    el.textContent = `${fInt(dados.total)} pessoas em ${ano}: ${fInt(local)} (${fPct(local / dados.total)}) do próprio estado-sede (${sede.uf}), ${fInt(outros)} de outros estados${extra}.`;
+  });
+
+  /* seta curva de a ate b; espessura e cor passadas pelo chamador */
+  function desenhaFluxo(svg, a, b, larg, cor, atraso) {
+    const dx = b.x - a.x, dy = b.y - a.y, len = Math.hypot(dx, dy) || 1;
+    const ux = dx / len, uy = dy / len;
+    const hs = 7 + larg * 1.3;
+    const E = { x: b.x - ux * 10, y: b.y - uy * 10 };
+    const C = { x: (a.x + E.x) / 2 + dy * 0.2, y: (a.y + E.y) / 2 - dx * 0.2 };
+    const pt = (t) => ({
+      x: (1 - t) * (1 - t) * a.x + 2 * (1 - t) * t * C.x + t * t * E.x,
+      y: (1 - t) * (1 - t) * a.y + 2 * (1 - t) * t * C.y + t * t * E.y,
+    });
+    const pts = [];
+    for (let i = 0; i <= 40; i++) pts.push(pt(i / 40));
+    /* a linha para antes da ponta para nao atravessar o triangulo */
+    const corpo = pts.slice(0, 38);
+    svg.append('path').attr('class', 'fluxo').attr('pathLength', 1)
+      .attr('d', 'M' + corpo.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join('L'))
+      .attr('fill', 'none').style('stroke', cor).attr('stroke-width', larg).attr('stroke-linecap', 'round')
+      .attr('stroke-opacity', 0.8).style('animation-delay', `${atraso}ms`);
+    const p1 = pts[40], p0 = pts[37];
+    const ang = Math.atan2(p1.y - p0.y, p1.x - p0.x);
+    const bx = p1.x - hs * Math.cos(ang), by = p1.y - hs * Math.sin(ang);
+    const nx = -Math.sin(ang) * hs * 0.55, ny = Math.cos(ang) * hs * 0.55;
+    svg.append('path').attr('class', 'ponta')
+      .attr('d', `M${p1.x.toFixed(1)},${p1.y.toFixed(1)}L${(bx + nx).toFixed(1)},${(by + ny).toFixed(1)}L${(bx - nx).toFixed(1)},${(by - ny).toFixed(1)}Z`)
+      .style('fill', cor).attr('fill-opacity', 0.9).style('animation-delay', `${atraso + 750}ms`);
+  }
+
+  /* ---------- o mapa ---------- */
+  dash.draw('c_origem', (el) => {
+    const c = contextoOrigem();
+    if (!c) { espera(el); return; }
+    el.classList.remove('dash-skeleton');
+    const { estados, ano, sede, dados, cent } = c;
+    if (!dados || !dados.total) { aviso(el, `Sem autorias em ${ano} com as trilhas marcadas.`); return; }
+    const W = Math.max(240, el.clientWidth), H = alturaMapa(W);
+    el.style.minHeight = H + 'px';
+    const { svg, w, tip } = setup(el, H);
+    svg.style('overflow', 'hidden');
+    const s = Math.min(w / ((LON[1] - LON[0]) * KX), H / (LAT[1] - LAT[0]));
+    const cx0 = (LON[0] + LON[1]) / 2, cy0 = (LAT[0] + LAT[1]) / 2;
+    const X = (lon) => w / 2 + (lon - cx0) * KX * s;
+    const Y = (lat) => H / 2 - (lat - cy0) * s;
+    const online = !sede || sede.lat == null;
+    const ufSede = online ? null : sede.uf;
+    const n = (uf) => dados.cont.get(uf) || 0;
+
+    /* todos os estados pintados pela regiao; o estado-sede ganha preenchimento total e contorno */
+    aneisDe(estados).forEach((r) => {
+      const d = 'M' + r.pts.map((p) => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('L') + 'Z';
+      const ehSede = r.uf === ufSede;
+      svg.append('path').attr('d', d).attr('class', 'uf').style('fill', corRegiao(r.regiao)).style('fill-opacity', ehSede ? 1 : 0.4)
+        .on('mousemove', (ev) => tip.show(`${r.nome} (${r.uf})`, [
+          { color: corRegiao(r.regiao), text: `${r.regiao}${ehSede ? ' · estado-sede' : ''}` },
+          { text: `${fInt(n(r.uf))} pessoas em ${ano}` },
+        ], ev))
+        .on('mouseleave', () => tip.hide());
+    });
+    if (ufSede) {
+      aneisDe(estados).filter((r) => r.uf === ufSede).forEach((r) => {
+        svg.append('path').attr('class', 'sede-contorno').style('pointer-events', 'none')
+          .attr('d', 'M' + r.pts.map((p) => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join('L') + 'Z');
+      });
+    }
+
+    const origens = [...dados.cont.entries()].filter(([uf]) => cent.has(uf) && uf !== ufSede).sort((a, b) => a[1] - b[1]);
+    const maxN = Math.max(1, ...origens.map(([, q]) => q));
+    if (online) {
+      /* edicao online: sem sede, entao circulos por estado em vez de setas */
+      origens.forEach(([uf, q]) => {
+        const ct = cent.get(uf);
+        svg.append('circle').attr('cx', X(ct.lon)).attr('cy', Y(ct.lat)).attr('r', 4 + 16 * Math.sqrt(q / maxN))
+          .style('fill', corRegiao(ct.regiao)).attr('fill-opacity', 0.8).attr('stroke', 'var(--color-bg)').attr('stroke-width', 1.5)
+          .on('mousemove', (ev) => tip.show(`${ct.nome} (${uf})`, [{ text: `${fInt(q)} pessoas em ${ano}` }], ev))
+          .on('mouseleave', () => tip.hide());
+      });
+    } else {
+      /* setas dos estados de origem ate a cidade-sede; mais grossa = mais pessoas */
+      const b = { x: X(sede.lon), y: Y(sede.lat) };
+      origens.forEach(([uf, q], i) => {
+        const ct = cent.get(uf);
+        desenhaFluxo(svg, { x: X(ct.lon), y: Y(ct.lat) }, b, 1.2 + 5.8 * Math.sqrt(q / maxN), corRegiao(ct.regiao), i * 50);
+      });
+      svg.append('circle').attr('cx', b.x).attr('cy', b.y).attr('r', 7).style('fill', 'var(--color-fg)')
+        .attr('stroke', 'var(--color-bg)').attr('stroke-width', 2).style('pointer-events', 'none');
+    }
+
+    /* rotulos: sigla e numero na origem (pequenos podem ser omitidos quando ha muitos estados) */
+    const poucos = origens.length <= 14;
+    origens.forEach(([uf, q]) => {
+      if (!(poucos || q >= 2)) return;
+      const ct = cent.get(uf);
+      svg.append('circle').attr('cx', X(ct.lon)).attr('cy', Y(ct.lat)).attr('r', 2.5).style('fill', 'var(--color-fg)').style('pointer-events', 'none');
+      svg.append('text').attr('class', 'halo').attr('x', X(ct.lon) + 6).attr('y', Y(ct.lat)).attr('dy', '0.32em')
+        .style('fill', 'var(--color-fg)').style('pointer-events', 'none').text(`${uf} ${fInt(q)}`);
+    });
+    if (!online) {
+      const side = X(sede.lon) > w * 0.55 ? 'end' : 'start';
+      const x = X(sede.lon) + (side === 'start' ? 12 : -12), y = Y(sede.lat) + 22;
+      const t = svg.append('text').attr('class', 'halo').attr('x', x).attr('y', y).attr('text-anchor', side).style('pointer-events', 'none');
+      t.append('tspan').attr('x', x).style('fill', 'var(--color-fg)').style('font-weight', 700).text(`Sede ${ano}: ${sede.cidade}/${sede.uf}`);
+      t.append('tspan').attr('x', x).attr('dy', '1.25em').text(`${fInt(n(ufSede))} pessoas do estado`);
+    } else {
+      svg.append('text').attr('class', 'halo').attr('x', w / 2).attr('y', 22).attr('text-anchor', 'middle')
+        .style('pointer-events', 'none').text(`Edição online em ${ano}: sem estado-sede`);
+    }
+  });
+
+  /* ---------- ranking das origens ---------- */
+  dash.draw('c_origens', (el) => {
+    const c = contextoOrigem();
+    if (!c) { espera(el); return; }
+    el.classList.remove('dash-skeleton');
+    const { ano, sede, dados, cent } = c;
+    if (!dados || !dados.total) { aviso(el, `Sem autorias em ${ano} com as trilhas marcadas.`); return; }
+    const ufSede = sede && sede.lat != null ? sede.uf : null;
+    const rows = [...dados.cont.entries()].map(([uf, q]) => ({
+      uf, q, nome: NOME_ORIGEM[uf] || (cent.get(uf) ? cent.get(uf).nome : uf),
+      cor: cent.get(uf) ? corRegiao(cent.get(uf).regiao) : 'var(--cds-chart-muted)',
+      rot: uf === ufSede ? `${uf} (sede)` : (NOME_ORIGEM[uf] || uf),
+    })).sort((a, b) => b.q - a.q).slice(0, 12);
+    const rh = 24, h = rows.length * rh + 12;
+    el.style.minHeight = h + 'px';
+    const { svg, w, tip } = setup(el, h);
+    const left = measure(svg, rows.map((d) => d.rot)) + 12;
+    const right = measure(svg, rows.map((d) => `${fInt(d.q)} · ${fPct(d.q / dados.total)}`)) + 10;
+    const x = d3.scaleLinear([0, d3.max(rows, (d) => d.q)], [left, w - right]);
+    const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (d, i) => `translate(0,${i * rh + 6})`);
+    g.append('text').attr('x', left - 8).attr('y', rh / 2).attr('dy', '0.32em').attr('text-anchor', 'end').attr('class', 'strong').text((d) => d.rot);
+    g.append('rect').attr('x', left).attr('y', 3).attr('height', rh - 8).attr('width', (d) => x(d.q) - left).attr('rx', 2).style('fill', (d) => d.cor);
+    g.append('text').attr('x', (d) => x(d.q) + 6).attr('y', rh / 2).attr('dy', '0.32em').text((d) => `${fInt(d.q)} · ${fPct(d.q / dados.total)}`);
+    g.append('rect').attr('x', 0).attr('y', 0).attr('width', w).attr('height', rh).attr('fill', 'transparent')
+      .on('mousemove', (ev, d) => tip.show(d.nome, [{ color: d.cor, text: `${fInt(d.q)} pessoas em ${ano} (${fPct(d.q / dados.total)})` }], ev))
+      .on('mouseleave', () => tip.hide());
+  });
+
+  chart('c_sede_pessoas', 1, (el, m) => {
+    const sedes = sedesDe(m);
+    if (!sedes) { esperando(el, ['sedes']); return; }
+    const mt = metricasAno(m);
+    const rows = sedes.filter((s) => mt.has(s.ano)).map((s) => {
+      const x = mt.get(s.ano);
+      const o = { ano: s.ano, cidade: s.cidade, uf: s.uf, pessoas: x.pessoas || 0, artigos: x.artigos || 0 };
+      REGIOES.forEach((r) => { o[r] = r === s.regiao ? o.pessoas : 0; });
+      return o;
+    });
+    if (!rows.length) { aviso(el, 'Nenhuma edição neste recorte.'); return; }
+    columns(el, rows, 'ano', String, REGIOES.map((r) => ({ key: r, label: r, color: corRegiao(r) })),
+      (d) => `${d.ano}: ${d.cidade}${d.uf ? '/' + d.uf : ''}`, (d) => [{ text: `Artigos: ${fInt(d.artigos)}` }]);
+  });
+
+  dash.draw('tbody_sedes', (tb) => {
+    tb.replaceChildren();
+    const m = model(); if (!m) return;
+    const sedes = sedesDe(m); if (!sedes) return;
+    const mt = metricasAno(m);
+    const frag = document.createDocumentFragment();
+    sedes.slice().sort((a, b) => b.ano - a.ano).forEach((s) => {
+      const x = mt.get(s.ano) || { artigos: 0, autorias: 0, pessoas: 0 };
+      const tr = document.createElement('tr');
+      [String(s.ano), s.cidade + (s.uf ? '/' + s.uf : ''), s.regiao === 'Online' ? '—' : s.regiao, s.formato,
+        fInt(x.artigos), fInt(x.autorias), fInt(x.pessoas)].forEach((v) => {
+        const td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
+      });
+      frag.appendChild(tr);
+    });
+    tb.appendChild(frag);
+  });
+
+  /* ---------- tabela de autores ---------- */
+  let sortF = 'nart', sortDir = -1, query = '';
+  const isText = (f) => f === 'nome' || f === 'inst';
+  const linhas = () => {
+    const m = model(); if (!m) return null;
+    const q = query.trim().toLowerCase();
+    const all = m.pessoas.map((p) => {
+      let top = '', n = 0;
+      p.insts.forEach((c, i) => { if (c > n) { n = c; top = i; } });
+      const o = { nome: p.nome, inst: top, nart: p.nart, nanos: p.nanos, ultimo: p.ultimo, porAno: p.porAno };
+      m.anosAll.forEach((a) => { o['y' + a] = p.porAno.has(a) ? p.porAno.get(a).size : 0; });
+      return o;
+    });
+    const f = q ? all.filter((d) => d.nome.toLowerCase().includes(q) || d.inst.toLowerCase().includes(q)) : all;
+    f.sort((a, b) => {
+      const c = isText(sortF) ? String(a[sortF]).localeCompare(String(b[sortF]), 'pt') : (a[sortF] || 0) - (b[sortF] || 0);
+      return c ? c * sortDir : a.nome.localeCompare(b.nome, 'pt');
+    });
+    return { total: all.length, rows: f };
+  };
+
+  dash.draw('autores_count', (el) => {
+    const v = linhas();
+    el.textContent = v ? `${fInt(v.rows.length)} de ${fInt(v.total)} pessoas` : '—';
+  });
+
+  /* cabecalho da tabela: colunas de ano seguem os anos presentes nos dados */
+  const colunasFixas = [['nome', 'Nome'], ['inst', 'Instituição principal'], ['nart', 'Artigos'], ['nanos', 'Anos'], ['ultimo', 'Último ano']];
+  const colunasDe = (m) => [...colunasFixas, ...m.anosAll.map((a) => ['y' + a, String(a)])];
+  const marcaOrdem = () => {
+    document.querySelectorAll('#tbl-autores thead th').forEach((th) => {
+      th.setAttribute('aria-sort', th.dataset.sort === sortF ? (sortDir === 1 ? 'ascending' : 'descending') : 'none');
+    });
+  };
+  dash.draw('thead_autores', (th) => {
+    const m = model(); if (!m) { th.replaceChildren(); th._sig = null; return; }
+    const cols = colunasDe(m);
+    const sig = cols.map((c) => c[0]).join(',');
+    if (th._sig !== sig) {
+      const tr = document.createElement('tr');
+      cols.forEach(([k, rot]) => {
+        const c = document.createElement('th'); c.dataset.sort = k;
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = rot;
+        c.appendChild(b); tr.appendChild(c);
+      });
+      th.replaceChildren(tr); th._sig = sig;
+    }
+    marcaOrdem();
+  });
+
+  dash.draw('tbody_autores', (tb) => {
+    tb.replaceChildren();
+    const v = linhas(); if (!v) return;
+    const cols = colunasDe(model()).map((c) => c[0]);
+    const frag = document.createDocumentFragment();
+    v.rows.forEach((d) => {
+      const tr = document.createElement('tr');
+      cols.forEach((c) => {
+        const td = document.createElement('td');
+        const val = d[c];
+        if (/^y\d{4}$/.test(c) && !val) { td.textContent = '·'; td.className = 'zero'; }
+        else td.textContent = val;
+        tr.appendChild(td);
+      });
+      frag.appendChild(tr);
+    });
+    tb.appendChild(frag);
+  });
+
+  document.querySelector('#tbl-autores thead').addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b) return;
+    const f = b.closest('th').dataset.sort;
+    if (sortF === f) sortDir = -sortDir; else { sortF = f; sortDir = isText(f) ? 1 : -1; }
+    marcaOrdem();
+    dash.draw('tbody_autores');
+  });
+  document.getElementById('q-autores').addEventListener('input', (e) => {
+    query = e.target.value;
+    dash.draw('tbody_autores'); dash.draw('autores_count');
+  });
+})();
+</script>

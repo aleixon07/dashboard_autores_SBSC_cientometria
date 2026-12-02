@@ -1,0 +1,1419 @@
+pessoa_id,nome,instituicao,ano,tipo,trilha,artigo_id,origem
+A0250,A0250,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42928,CE
+A0081,A0081,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42928,CE
+A0060,A0060,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42928,CE
+A0712,A0712,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42928,CE
+A0136,A0136,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42928,CE
+A0792,A0792,Federal Institute of Rondônia (IFRO),2026,Anais,Artigos de Pesquisa,A42929,RO
+A0356,A0356,Universidade Federal Fluminense (UFF),2026,Anais,Artigos de Pesquisa,A42929,RJ
+A0051,A0051,Universidade Federal Fluminense (UFF),2026,Anais,Artigos de Pesquisa,A42929,RJ
+A0052,A0052,Federal University of Piauí (UFPI),2026,Anais,Artigos de Pesquisa,A42929,PI
+A0794,A0794,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42930,PA
+A0328,A0328,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42930,PA
+A0645,A0645,Universidade Federal do Pará (UFPA) | Universidade de Siegen,2026,Anais,Artigos de Pesquisa,A42930,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42930,PA
+A0732,A0732,Instituto Federal do Rio de Janeiro (IFRJ),2026,Anais,Artigos de Pesquisa,A42931,RJ
+A0605,A0605,Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (Cefet/RJ),2026,Anais,Artigos de Pesquisa,A42931,RJ
+A0742,A0742,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Pesquisa,A42932,SC
+A0752,A0752,University of Lincoln,2026,Anais,Artigos de Pesquisa,A42932,EXT
+A0162,A0162,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Pesquisa,A42932,SC
+A0354,A0354,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42933,RN
+A0517,A0517,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42933,RN
+A0744,A0744,Universidade Federal de Campina Grande (UFCG),2026,Anais,Artigos de Pesquisa,A42933,PB
+A0595,A0595,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42933,RN
+A0344,A0344,Universidade de São Paulo (USP) | Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Pesquisa,A42934,SP
+A0309,A0309,Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Pesquisa,A42934,PE
+A0246,A0246,Instituto de Pesquisas Tecnológicas (IPT),2026,Anais,Artigos de Pesquisa,A42935,SP
+A0452,A0452,Instituto de Pesquisas Tecnológicas (IPT),2026,Anais,Artigos de Pesquisa,A42935,SP
+A0622,A0622,Instituto de Pesquisas Tecnológicas (IPT),2026,Anais,Artigos de Pesquisa,A42935,SP
+A0092,A0092,Instituto de Pesquisas Tecnológicas (IPT),2026,Anais,Artigos de Pesquisa,A42935,SP
+A0314,A0314,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Pesquisa,A42936,RS
+A0443,A0443,Grupo Hospitalar Conceição (GHC) – Hospital da Criança,2026,Anais,Artigos de Pesquisa,A42936,RS
+A0771,A0771,Escola Politécnica – Atitus Educação,2026,Anais,Artigos de Pesquisa,A42936,RS
+A0707,A0707,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Pesquisa,A42936,RS
+A0211,A0211,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais,Artigos de Pesquisa,A42937,RJ
+A0137,A0137,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais,Artigos de Pesquisa,A42937,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais,Artigos de Pesquisa,A42937,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais,Artigos de Pesquisa,A42937,RJ
+A0538,A0538,Centro Universitário Internacional (UNINTER) | Universidade Federal do Paraná (UFPR),2026,Anais,Artigos de Pesquisa,A42938,PR
+A0414,A0414,Universidade Federal do Paraná (UFPR),2026,Anais,Artigos de Pesquisa,A42938,PR
+A0726,A0726,Universidade Federal do Paraná (UFPR),2026,Anais,Artigos de Pesquisa,A42938,PR
+A0257,A0257,Universidade Federal do Paraná (UFPR),2026,Anais,Artigos de Pesquisa,A42938,PR
+A0076,A0076,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Pesquisa,A42939,RS
+A0071,A0071,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Pesquisa,A42939,RS
+A0557,A0557,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Pesquisa,A42939,RS
+A0450,A0450,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Pesquisa,A42939,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Pesquisa,A42939,RS
+A0746,A0746,Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Pesquisa,A42940,PE
+A0023,A0023,Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Pesquisa,A42940,PE
+A0069,A0069,Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Pesquisa,A42940,PE
+A0424,A0424,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42941,PA
+A0754,A0754,Universidade de São Paulo (USP),2026,Anais,Artigos de Pesquisa,A42941,SP
+A0054,A0054,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42941,PA
+A0455,A0455,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42941,CE
+A0513,A0513,Universidade de São Paulo (USP),2026,Anais,Artigos de Pesquisa,A42941,SP
+A0042,A0042,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42941,PA
+A0016,A0016,Universidade Federal Fluminense (UFF),2026,Anais,Artigos de Pesquisa,A42942,RJ
+A0719,A0719,Universidade Federal Fluminense (UFF),2026,Anais,Artigos de Pesquisa,A42942,RJ
+A0084,A0084,Universidade Federal Fluminense (UFF),2026,Anais,Artigos de Pesquisa,A42942,RJ
+A0029,A0029,Universidade do Estado do Rio de Janeiro (UERJ),2026,Anais,Artigos de Pesquisa,A42942,RJ
+A0703,A0703,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Pesquisa,A42943,RS
+A0012,A0012,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Pesquisa,A42943,RS
+A0151,A0151,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Pesquisa,A42943,RS
+A0258,A0258,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42944,CE
+A0241,A0241,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42944,CE
+A0768,A0768,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42944,CE
+A0046,A0046,Universidade Federal do Ceará (UFC),2026,Anais,Artigos de Pesquisa,A42944,CE
+A0370,A0370,Universidade do Estado do Pará (UEPA),2026,Anais,Artigos de Pesquisa,A42945,PA
+A0665,A0665,Universidade do Estado do Pará (UEPA),2026,Anais,Artigos de Pesquisa,A42945,PA
+A0415,A0415,Universidade do Estado do Pará (UEPA),2026,Anais,Artigos de Pesquisa,A42945,PA
+A0536,A0536,Universidade do Estado do Pará (UEPA),2026,Anais,Artigos de Pesquisa,A42945,PA
+A0382,A0382,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42946,RN
+A0456,A0456,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42946,RN
+A0376,A0376,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42946,RN
+A0273,A0273,"Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte (IFRN)",2026,Anais,Artigos de Pesquisa,A42946,RN
+A0591,A0591,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42946,RN
+A0715,A0715,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42946,RN
+A0199,A0199,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42946,RN
+A0083,A0083,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Pesquisa,A42947,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Pesquisa,A42947,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Pesquisa,A42947,BA
+A0775,A0775,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Pesquisa,A42947,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Pesquisa,A42947,BA
+A0713,A0713,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42948,RN
+A0199,A0199,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42948,RN
+A0505,A0505,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42948,RN
+A0216,A0216,Universidade Federal do Rio Grande do Norte (UFRN),2026,Anais,Artigos de Pesquisa,A42948,RN
+A0632,A0632,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42949,PA
+A0247,A0247,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42949,PA
+A0042,A0042,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Pesquisa,A42949,PA
+A0611,A0611,Universidade Federal do Pampa (UNIPAMPA),2026,Anais,Artigos de Colaboração na Extensão,A42950,RS
+A0164,A0164,Universidade Federal do Pampa (UNIPAMPA),2026,Anais,Artigos de Colaboração na Extensão,A42950,RS
+A0181,A0181,Secretaria Municipal de Saúde - Alegrete | Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42950,RS
+A0648,A0648,Universidade Federal do Pampa (UNIPAMPA),2026,Anais,Artigos de Colaboração na Extensão,A42951,RS
+A0181,A0181,Secretaria Municipal de Saúde - Alegrete | Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42951,RS
+A0164,A0164,Universidade Federal do Pampa (UNIPAMPA),2026,Anais,Artigos de Colaboração na Extensão,A42951,RS
+A0574,A0574,Universidade Federal do Pampa (UNIPAMPA),2026,Anais,Artigos de Colaboração na Extensão,A42951,RS
+A0465,A0465,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0482,A0482,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0735,A0735,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0272,A0272,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0412,A0412,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0614,A0614,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0745,A0745,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0756,A0756,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0162,A0162,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42952,SC
+A0441,A0441,Instituto Federal do Paraná (IFPR),2026,Anais,Artigos de Colaboração na Extensão,A42953,PR
+A0692,A0692,Instituto Federal do Paraná (IFPR),2026,Anais,Artigos de Colaboração na Extensão,A42953,PR
+A0342,A0342,Universidade de Brasília (UnB),2026,Anais,Artigos de Colaboração na Extensão,A42953,DF
+A0147,A0147,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0153,A0153,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0154,A0154,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0156,A0156,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0148,A0148,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0070,A0070,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0152,A0152,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0066,A0066,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0157,A0157,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais,Artigos de Colaboração na Extensão,A42954,PE
+A0550,A0550,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42955,RS
+A0655,A0655,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42955,RS
+A0696,A0696,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42955,RS
+A0766,A0766,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42955,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42955,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2026,Anais,Artigos de Colaboração na Extensão,A42956,RS
+A0510,A0510,Secretaria Municipal de Saúde - Porto Alegre,2026,Anais,Artigos de Colaboração na Extensão,A42957,RS
+A0299,A0299,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Colaboração na Extensão,A42957,RS
+A0279,A0279,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Colaboração na Extensão,A42957,RS
+A0618,A0618,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Colaboração na Extensão,A42957,RS
+A0621,A0621,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Colaboração na Extensão,A42957,RS
+A0669,A0669,Secretaria Municipal de Saúde - Porto Alegre,2026,Anais,Artigos de Colaboração na Extensão,A42957,RS
+A0743,A0743,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Colaboração na Extensão,A42958,PA
+A0454,A0454,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Colaboração na Extensão,A42958,PA
+A0620,A0620,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Colaboração na Extensão,A42958,PA
+A0329,A0329,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Colaboração na Extensão,A42958,PA
+A0458,A0458,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Colaboração na Extensão,A42958,PA
+A0307,A0307,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Colaboração na Extensão,A42958,PA
+A0429,A0429,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42959,SC
+A0004,A0004,Universidade Federal do Pará (UFPA),2026,Anais,Artigos de Colaboração na Extensão,A42959,PA
+A0253,A0253,Universidade Federal de Santa Catarina (UFSC),2026,Anais,Artigos de Colaboração na Extensão,A42959,SC
+A0074,A0074,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42960,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42960,RJ
+A0502,A0502,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42961,PA
+A0065,A0065,Universidade Federal do Oeste do Pará (UFOPA) | Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42961,PA
+A0036,A0036,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42962,BA
+A0405,A0405,Universidade Federal da Bahia (UFBA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42962,BA
+A0755,A0755,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0602,A0602,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0146,A0146,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0597,A0597,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0531,A0531,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0503,A0503,Universidade Federal do Oeste do Pará (UFOPA),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0065,A0065,Universidade Federal do Oeste do Pará (UFOPA) | Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42963,PA
+A0210,A0210,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0204,A0204,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0188,A0188,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0256,A0256,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0393,A0393,Escola Politécnica – Atitus Educação,2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0151,A0151,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0043,A0043,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,RS
+A0523,A0523,Universidade Federal de Pernambuco (UFPE),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42964,PE
+A0483,A0483,Universidade Federal de Itajubá (UNIFEI),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42965,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42965,MG
+A0770,A0770,Universidade Federal de Itajubá (UNIFEI),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42965,MG
+A0302,A0302,Universidade Federal de Itajubá (UNIFEI),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42965,MG
+A0389,A0389,Universidade do Vale do Sapucaí (Univás),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42965,MG
+A0612,A0612,Empresa de Pesquisa Agropecuária de Minas Gerais (EPAMIG Sul),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42965,MG
+A0049,A0049,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42966,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42966,RJ
+A0117,A0117,Universidade Federal de Minas Gerais (UFMG),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42967,MG
+A0012,A0012,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42967,RS
+A0650,A0650,Universidade Federal de Minas Gerais (UFMG),2026,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A42967,MG
+A0074,A0074,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42969,RJ
+A0001,A0001,Universidade Federal de Ciências da Saúde de Porto Alegre (UFCSPA),2026,Anais Estendidos,Desenho de Pesquisa,E42969,RS
+A0380,A0380,Universidade Federal de Ciências da Saúde de Porto Alegre (UFCSPA),2026,Anais Estendidos,Desenho de Pesquisa,E42970,RS
+A0748,A0748,Universidade Federal de Ciências da Saúde de Porto Alegre (UFCSPA),2026,Anais Estendidos,Desenho de Pesquisa,E42970,RS
+A0654,A0654,Universidade Federal de Ciências da Saúde de Porto Alegre (UFCSPA),2026,Anais Estendidos,Desenho de Pesquisa,E42970,RS
+A0142,A0142,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,Desenho de Pesquisa,E42971,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,Desenho de Pesquisa,E42971,RJ
+A0211,A0211,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42972,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42972,RJ
+A0124,A0124,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42972,RJ
+A0310,A0310,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42973,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42973,RJ
+A0680,A0680,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,Desenho de Pesquisa,E42973,RJ
+A0165,A0165,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Desenho de Pesquisa,E42974,PE
+A0175,A0175,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Desenho de Pesquisa,E42974,PE
+A0167,A0167,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Desenho de Pesquisa,E42974,PE
+A0198,A0198,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Desenho de Pesquisa,E42974,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Desenho de Pesquisa,E42974,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Desenho de Pesquisa,E42974,PE
+A0646,A0646,Universidade do Estado do Pará (UEPA),2026,Anais Estendidos,Desenho de Pesquisa,E42975,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2026,Anais Estendidos,Desenho de Pesquisa,E42975,PA
+A0155,A0155,Universidade Federal do Pará (UFPA),2026,Anais Estendidos,Desenho de Pesquisa,E42975,PA
+A0236,A0236,Universidade Federal do Pará (UFPA),2026,Anais Estendidos,Desenho de Pesquisa,E42976,PA
+A0155,A0155,Universidade Federal do Pará (UFPA),2026,Anais Estendidos,Desenho de Pesquisa,E42976,PA
+A0721,A0721,Universidade Estadual do Ceará (UECE),2026,Anais Estendidos,Desenho de Pesquisa,E42977,CE
+A0396,A0396,Universidade Estadual do Ceará (UECE),2026,Anais Estendidos,Desenho de Pesquisa,E42977,CE
+A0398,A0398,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42978,CE
+A0060,A0060,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42978,CE
+A0417,A0417,Universidade do Estado de Santa Catarina (UDESC),2026,Anais Estendidos,Desenho de Pesquisa,E42979,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2026,Anais Estendidos,Desenho de Pesquisa,E42979,SC
+A0019,A0019,Universidade do Estado de Santa Catarina (UDESC),2026,Anais Estendidos,Desenho de Pesquisa,E42979,SC
+A0442,A0442,"Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais (IFSULDEMINAS)",2026,Anais Estendidos,Desenho de Pesquisa,E42980,MG
+A0436,A0436,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42981,CE
+A0486,A0486,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42981,CE
+A0401,A0401,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42981,CE
+A0358,A0358,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42981,CE
+A0599,A0599,Universidade Federal do Ceará (UFC),2026,Anais Estendidos,Desenho de Pesquisa,E42981,CE
+A0047,A0047,Universidade Federal de Itajubá (UNIFEI),2026,Anais Estendidos,Desenho de Pesquisa,E42982,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2026,Anais Estendidos,Desenho de Pesquisa,E42982,MG
+A0204,A0204,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais Estendidos,Desenho de Pesquisa,E42983,RS
+A0210,A0210,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais Estendidos,Desenho de Pesquisa,E42983,RS
+A0188,A0188,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais Estendidos,Desenho de Pesquisa,E42983,RS
+A0151,A0151,Universidade Federal do Rio Grande do Sul (UFRGS),2026,Anais Estendidos,Desenho de Pesquisa,E42983,RS
+A0043,A0043,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2026,Anais Estendidos,Desenho de Pesquisa,E42983,RS
+A0791,A0791,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42984,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42984,RJ
+A0025,A0025,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42984,RJ
+A0020,A0020,Universidade Estadual de Campinas (UNICAMP),2026,Anais Estendidos,Desenho de Pesquisa,E42985,SP
+A0353,A0353,Universidade Estadual de Campinas (UNICAMP),2026,Anais Estendidos,Desenho de Pesquisa,E42985,SP
+A0489,A0489,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2026,Anais Estendidos,Desenho de Pesquisa,E42986,MG
+A0304,A0304,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2026,Anais Estendidos,Desenho de Pesquisa,E42986,MG
+A0542,A0542,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2026,Anais Estendidos,Desenho de Pesquisa,E42986,MG
+A0041,A0041,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42987,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42987,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Desenho de Pesquisa,E42987,RJ
+A0057,A0057,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Artigos Internacionais,E42988,RJ
+A0030,A0030,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Artigos Internacionais,E42988,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Artigos Internacionais,E42988,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,Artigos Internacionais,E42988,RJ
+A0422,A0422,"Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)",2026,Anais Estendidos,Artigos Internacionais,E42989,MA
+A0662,A0662,"Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)",2026,Anais Estendidos,Artigos Internacionais,E42989,MA
+A0772,A0772,"Instituto Federal de Educação, Ciência e Tecnologia do Maranhão (IFMA)",2026,Anais Estendidos,Artigos Internacionais,E42989,MA
+A0128,A0128,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42990,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42990,RJ
+A0131,A0131,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42991,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42991,RJ
+A0378,A0378,Harvard University,2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42991,EXT
+A0053,A0053,Universidade Federal do Pará (UFPA) | Federal Institute of Pará (IFPA),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42992,PA
+A0155,A0155,Universidade Federal do Pará (UFPA),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42992,PA
+A0097,A0097,Universidade de Pernambuco (UPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42992,PE
+A0004,A0004,Universidade Federal do Pará (UFPA),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42992,PA
+A0351,A0351,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42993,RJ
+A0765,A0765,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42993,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42993,RJ
+A0460,A0460,Universidade Federal de Pernambuco (UFPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42994,PE
+A0069,A0069,Universidade Federal de Pernambuco (UFPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42994,PE
+A0423,A0423,Universidade Federal de Pernambuco (UFPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42995,PE
+A0069,A0069,Universidade Federal de Pernambuco (UFPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42995,PE
+A0083,A0083,Universidade Federal da Bahia (UFBA),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42996,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42996,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42996,BA
+A0488,A0488,Universidade Federal do Paraná (UFPR),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42997,PR
+A0349,A0349,Universidade Federal do Paraná (UFPR),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42997,PR
+A0362,A0362,Universidade Federal de Pernambuco (UFPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42998,PE
+A0674,A0674,Universidade Federal de Pernambuco (UFPE),2026,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E42998,PE
+A0060,A0060,"Instituto de Gestão, Redes Tecnológicas e Energias (iRede) | Universidade Federal do Ceará (UFC)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E42999,CE
+A0283,A0283,"Instituto de Gestão, Redes Tecnológicas e Energias (iRede)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E42999,CE
+A0235,A0235,"Instituto de Gestão, Redes Tecnológicas e Energias (iRede)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E42999,CE
+A0232,A0232,"Instituto de Gestão, Redes Tecnológicas e Energias (iRede)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E42999,CE
+A0530,A0530,"Instituto de Gestão, Redes Tecnológicas e Energias (iRede)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E42999,CE
+A0154,A0154,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0156,A0156,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0148,A0148,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0070,A0070,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0147,A0147,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0153,A0153,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0152,A0152,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0066,A0066,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0157,A0157,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43000,PE
+A0152,A0152,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0154,A0154,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0156,A0156,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0148,A0148,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0070,A0070,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0147,A0147,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0153,A0153,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0066,A0066,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0157,A0157,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43001,PE
+A0165,A0165,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43002,PE
+A0175,A0175,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43002,PE
+A0167,A0167,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43002,PE
+A0198,A0198,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43002,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43002,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2026,Anais Estendidos,Trilha de Colaboração na Prática,E43002,PE
+A0360,A0360,Fundação Paulo Feitoza (FPF Tech),2026,Anais Estendidos,Trilha de Colaboração na Prática,E43003,AM
+A0527,A0527,Fundação Paulo Feitoza (FPF Tech),2026,Anais Estendidos,Trilha de Colaboração na Prática,E43003,AM
+A0268,A0268,Fundação Paulo Feitoza (FPF Tech),2026,Anais Estendidos,Trilha de Colaboração na Prática,E43003,AM
+A0640,A0640,Fundação Paulo Feitoza (FPF Tech),2026,Anais Estendidos,Trilha de Colaboração na Prática,E43003,AM
+A0725,A0725,Fundação Paulo Feitoza (FPF Tech),2026,Anais Estendidos,Trilha de Colaboração na Prática,E43003,AM
+A0784,A0784,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35801,CE
+A0219,A0219,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35801,CE
+A0081,A0081,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35801,CE
+A0170,A0170,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35801,CE
+A0060,A0060,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35801,CE
+A0081,A0081,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35802,CE
+A0615,A0615,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35802,CE
+A0733,A0733,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35802,CE
+A0060,A0060,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35802,CE
+A0170,A0170,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35802,CE
+A0136,A0136,Universidade Federal do Ceará (UFC),2025,Anais,Artigos Completos,A35802,CE
+A0249,A0249,Universidade Federal Fluminense (UFF),2025,Anais,Artigos Completos,A35803,RJ
+A0096,A0096,Universidade Federal Fluminense (UFF),2025,Anais,Artigos Completos,A35803,RJ
+A0348,A0348,Universidade Federal de Sergipe (UFS),2025,Anais,Artigos Completos,A35804,SE
+A0109,A0109,Universidade Estadual de Feira de Santana (UEFS),2025,Anais,Artigos Completos,A35805,BA
+A0637,A0637,Universidade Estadual de Feira de Santana (UEFS),2025,Anais,Artigos Completos,A35805,BA
+A0143,A0143,Universidade Estadual de Feira de Santana (UEFS),2025,Anais,Artigos Completos,A35805,BA
+A0491,A0491,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35806,AM
+A0055,A0055,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35806,AM
+A0338,A0338,Universidade do Estado do Amazonas (UEA),2025,Anais,Artigos Completos,A35807,AM
+A0323,A0323,Universidade do Estado do Amazonas (UEA),2025,Anais,Artigos Completos,A35807,AM
+A0493,A0493,Universidade do Estado do Amazonas (UEA) | Universidade Federal do Maranhão (UFMA),2025,Anais,Artigos Completos,A35807,AM
+A0130,A0130,Universidade Federal do Maranhão (UFMA),2025,Anais,Artigos Completos,A35807,MA
+A0580,A0580,Universidade Federal do Maranhão (UFMA),2025,Anais,Artigos Completos,A35807,MA
+A0098,A0098,Universidade do Estado do Amazonas (UEA),2025,Anais,Artigos Completos,A35807,AM
+A0282,A0282,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35808,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35808,SC
+A0254,A0254,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35809,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35809,SC
+A0064,A0064,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35809,SC
+A0481,A0481,Universidade Federal de Pernambuco (UFPE),2025,Anais,Artigos Completos,A35810,PE
+A0023,A0023,Universidade Federal de Pernambuco (UFPE),2025,Anais,Artigos Completos,A35810,PE
+A0069,A0069,Universidade Federal de Pernambuco (UFPE),2025,Anais,Artigos Completos,A35810,PE
+A0623,A0623,Universidade de Pernambuco (UPE),2025,Anais,Artigos Completos,A35810,PE
+A0579,A0579,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos Completos,A35811,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos Completos,A35811,RJ
+A0474,A0474,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos Completos,A35811,RJ
+A0785,A0785,Cesar School,2025,Anais,Artigos Completos,A35812,PE
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35812,AM
+A0022,A0022,Northern Arizona University (NAU),2025,Anais,Artigos Completos,A35812,EXT
+A0298,A0298,Universidade Federal Rural de Pernambuco (UFRPE),2025,Anais,Artigos Completos,A35812,PE
+A0071,A0071,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos Completos,A35813,RS
+A0076,A0076,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos Completos,A35813,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos Completos,A35813,RS
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos Completos,A35814,RJ
+A0041,A0041,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos Completos,A35814,RJ
+A0074,A0074,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos Completos,A35814,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos Completos,A35814,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos Completos,A35814,RJ
+A0026,A0026,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0384,A0384,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0113,A0113,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0276,A0276,Eastern Kentucky University (EKU),2025,Anais,Artigos Completos,A35815,EXT
+A0334,A0334,Eastern Kentucky University (EKU),2025,Anais,Artigos Completos,A35815,EXT
+A0118,A0118,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0140,A0140,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0022,A0022,Northern Arizona University (NAU),2025,Anais,Artigos Completos,A35815,EXT
+A0045,A0045,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35815,AM
+A0016,A0016,Universidade Federal Fluminense (UFF),2025,Anais,Artigos Completos,A35816,RJ
+A0368,A0368,Instituto Nacional de Pesquisas Espaciais (INPE),2025,Anais,Artigos Completos,A35816,SP
+A0716,A0716,Instituto Nacional de Pesquisas Espaciais (INPE),2025,Anais,Artigos Completos,A35816,SP
+A0035,A0035,Instituto Nacional de Pesquisas Espaciais (INPE),2025,Anais,Artigos Completos,A35816,SP
+A0499,A0499,Universidade do Estado do Amazonas (UEA),2025,Anais,Artigos Completos,A35817,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2025,Anais,Artigos Completos,A35817,AM
+A0601,A0601,Universidade do Estado do Amazonas (UEA),2025,Anais,Artigos Completos,A35817,AM
+A0076,A0076,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos Completos,A35818,RS
+A0071,A0071,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos Completos,A35818,RS
+A0012,A0012,Universidade Federal do Rio Grande do Sul (UFRGS),2025,Anais,Artigos Completos,A35818,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos Completos,A35818,RS
+A0064,A0064,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35819,SC
+A0078,A0078,Universidade Federal de Santa Catarina (UFSC),2025,Anais,Artigos Completos,A35819,SC
+A0753,A0753,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35820,SC
+A0064,A0064,Universidade do Estado de Santa Catarina (UDESC),2025,Anais,Artigos Completos,A35820,SC
+A0496,A0496,Universidade Federal do Oeste do Pará (UFOPA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35821,PA
+A0793,A0793,Universidade Federal do Oeste do Pará (UFOPA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35821,PA
+A0372,A0372,Universidade Federal do Oeste do Pará (UFOPA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35821,PA
+A0558,A0558,Secretaria Municipal de Saúde de Santarém (SEMSA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35821,PA
+A0065,A0065,Universidade Federal do Oeste do Pará (UFOPA) | Universidade Federal de Pernambuco (UFPE),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35821,PA
+A0619,A0619,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35822,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35822,RJ
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35822,RS
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35822,RJ
+A0512,A0512,Universidade Federal do Oeste do Pará (UFOPA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35823,PA
+A0146,A0146,Universidade Federal do Oeste do Pará (UFOPA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35823,PA
+A0065,A0065,Universidade Federal do Oeste do Pará (UFOPA) | Universidade Federal de Pernambuco (UFPE),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35823,PA
+A0083,A0083,Universidade Federal da Bahia (UFBA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35824,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35824,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35824,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35824,BA
+A0035,A0035,Universidade Federal da Bahia (UFBA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35824,BA
+A0659,A0659,Universidade Federal do Oeste do Pará (UFOPA),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35825,PA
+A0065,A0065,Universidade Federal do Oeste do Pará (UFOPA) | Universidade Federal de Pernambuco (UFPE),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35825,PA
+A0461,A0461,Universidade Federal de Minas Gerais (UFMG),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35826,MG
+A0116,A0116,Universidade Federal de Viçosa (UFV),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35826,MG
+A0275,A0275,Universidade Federal de Minas Gerais (UFMG),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35826,MG
+A0079,A0079,Universidade Federal de Minas Gerais (UFMG),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35826,MG
+A0399,A0399,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0244,A0244,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0260,A0260,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0324,A0324,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0568,A0568,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0327,A0327,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0046,A0046,Universidade Federal do Ceará (UFC),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35827,CE
+A0359,A0359,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35828,RJ
+A0686,A0686,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35828,RJ
+A0142,A0142,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35828,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A35828,RJ
+A0221,A0221,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Desenho de Pesquisa,E35829,RJ
+A0278,A0278,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Desenho de Pesquisa,E35829,RJ
+A0700,A0700,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Desenho de Pesquisa,E35829,RJ
+A0625,A0625,Universidade Federal de Alagoas (UFAL),2025,Anais Estendidos,Desenho de Pesquisa,E35829,AL
+A0339,A0339,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35830,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35830,RJ
+A0057,A0057,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35831,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35831,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35831,RJ
+A0030,A0030,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35831,RJ
+A0647,A0647,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35832,RJ
+A0027,A0027,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35832,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35832,RJ
+A0397,A0397,Universidade Federal do Ceará (UFC),2025,Anais Estendidos,Desenho de Pesquisa,E35833,CE
+A0544,A0544,Universidade Federal do Ceará (UFC),2025,Anais Estendidos,Desenho de Pesquisa,E35833,CE
+A0060,A0060,Universidade Federal do Ceará (UFC),2025,Anais Estendidos,Desenho de Pesquisa,E35833,CE
+A0049,A0049,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35834,RJ
+A0048,A0048,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35834,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35834,RJ
+A0490,A0490,Universidade Federal do Ceará (UFC),2025,Anais Estendidos,Desenho de Pesquisa,E35835,CE
+A0060,A0060,Universidade Federal do Ceará (UFC),2025,Anais Estendidos,Desenho de Pesquisa,E35835,CE
+A0240,A0240,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35836,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35836,RJ
+A0508,A0508,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35837,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35837,RJ
+A0041,A0041,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35838,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35838,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35838,RJ
+A0340,A0340,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35839,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35839,RJ
+A0025,A0025,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35839,RJ
+A0767,A0767,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35840,RJ
+A0444,A0444,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35840,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35840,RJ
+A0108,A0108,Colégio Pedro II (CP2) | Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35841,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,Desenho de Pesquisa,E35841,RJ
+A0406,A0406,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35842,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Desenho de Pesquisa,E35842,RJ
+A0052,A0052,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Artigos Internacionais,E35843,RJ
+A0473,A0473,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Artigos Internacionais,E35843,RJ
+A0321,A0321,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Artigos Internacionais,E35843,RJ
+A0051,A0051,Universidade Federal Fluminense (UFF),2025,Anais Estendidos,Artigos Internacionais,E35843,RJ
+A0528,A0528,Universidade Federal do Tocantins (UFT),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35844,TO
+A0161,A0161,Universidade Federal do Tocantins (UFT),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35844,TO
+A0425,A0425,Universidade de Brasília (UnB),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35845,DF
+A0547,A0547,Universidade de Brasília (UnB),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35845,DF
+A0064,A0064,Universidade do Estado de Santa Catarina (UDESC),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35846,SC
+A0078,A0078,Universidade Federal de Santa Catarina (UFSC),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35846,SC
+A0363,A0363,Universidade Federal de Jataí (UFJ) | Universidade Federal de Pernambuco (UFPE),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35847,GO
+A0749,A0749,Universidade Federal de Pernambuco (UFPE),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35847,PE
+A0610,A0610,Brunel University London,2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35847,EXT
+A0487,A0487,Universidade Federal do Tocantins (UFT),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35848,TO
+A0161,A0161,Universidade Federal do Tocantins (UFT),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35848,TO
+A0144,A0144,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35849,RJ
+A0044,A0044,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35849,RJ
+A0119,A0119,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E35849,RJ
+A0024,A0024,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E35850,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E35850,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2025,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E35850,RJ
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35851,SC
+A0019,A0019,Universidade do Estado de Santa Catarina (UDESC),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35851,SC
+A0747,A0747,Universidade do Estado de Santa Catarina (UDESC),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35851,SC
+A0624,A0624,Universidade do Estado de Santa Catarina (UDESC),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35851,SC
+A0031,A0031,Universidade Federal de Santa Catarina (UFSC),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35851,SC
+A0717,A0717,Universidade Federal de Pernambuco (UFPE),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35852,PE
+A0023,A0023,Universidade Federal de Pernambuco (UFPE),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35852,PE
+A0044,A0044,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2025,Anais Estendidos,Trilha de Reflexões e Provocações,E35853,RJ
+A0207,A0207,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos Completos,A28100,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos Completos,A28100,RJ
+A0010,A0010,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28101,BA
+A0036,A0036,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28101,BA
+A0035,A0035,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28101,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28101,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28101,BA
+A0722,A0722,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28102,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28102,BA
+A0036,A0036,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28102,BA
+A0035,A0035,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28102,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28102,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28102,BA
+A0036,A0036,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28103,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28103,BA
+A0035,A0035,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28103,BA
+A0111,A0111,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28103,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28103,BA
+A0123,A0123,London School of Economics and Political Science (LSE),2024,Anais,Artigos Completos,A28103,EXT
+A0107,A0107,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28103,BA
+A0132,A0132,Federal University of Western Bahia (UFOB),2024,Anais,Artigos Completos,A28103,BA
+A0144,A0144,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos Completos,A28104,RJ
+A0044,A0044,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos Completos,A28104,RJ
+A0119,A0119,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos Completos,A28104,RJ
+A0007,A0007,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28105,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28105,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28105,BA
+A0234,A0234,Universidade Federal de Itajubá (UNIFEI),2024,Anais,Artigos Completos,A28106,MG
+A0047,A0047,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos Completos,A28106,RJ
+A0447,A0447,Universidade Federal de Itajubá (UNIFEI),2024,Anais,Artigos Completos,A28106,MG
+A0408,A0408,Universidade Federal de Itajubá (UNIFEI),2024,Anais,Artigos Completos,A28106,MG
+A0695,A0695,Universidade Federal de Itajubá (UNIFEI),2024,Anais,Artigos Completos,A28106,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2024,Anais,Artigos Completos,A28106,MG
+A0350,A0350,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos Completos,A28107,AM
+A0730,A0730,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos Completos,A28107,AM
+A0026,A0026,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos Completos,A28107,AM
+A0118,A0118,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos Completos,A28107,AM
+A0140,A0140,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos Completos,A28107,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos Completos,A28107,AM
+A0386,A0386,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28108,BA
+A0271,A0271,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos Completos,A28108,BA
+A0472,A0472,Interactive Technologies Institute (ITI/LARSyS),2024,Anais,Artigos Completos,A28108,EXT
+A0150,A0150,Universidade de São Paulo (USP),2024,Anais,Artigos Completos,A28108,SP
+A0129,A0129,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos Completos,A28109,RJ
+A0114,A0114,"Universidade Federal do Rio de Janeiro (UFRJ) | Instituto Federal de Educação, Ciência e Tecnologia Baiano (IF Baiano)",2024,Anais,Artigos Completos,A28109,RJ
+A0089,A0089,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos Completos,A28109,RJ
+A0305,A0305,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos Completos,A28109,RJ
+A0691,A0691,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos Completos,A28109,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos Completos,A28109,RJ
+A0238,A0238,Universidade Federal de Pernambuco (UFPE),2024,Anais,Artigos Completos,A28110,PE
+A0023,A0023,Universidade Federal de Pernambuco (UFPE),2024,Anais,Artigos Completos,A28110,PE
+A0189,A0189,"Universidade de Pernambuco (UPE) | Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28111,PE
+A0592,A0592,Universidade de Pernambuco (UPE),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28111,PE
+A0613,A0613,Universidade de Pernambuco (UPE),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28111,PE
+A0671,A0671,Universidade de Pernambuco (UPE),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28111,PE
+A0024,A0024,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28112,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28112,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28112,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28112,RJ
+A0485,A0485,"Instituto Federal de Educação, Ciência e Tecnologia da Bahia (IFBA) | Universidade Estadual de Feira de Santana (UEFS)",2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28113,BA
+A0173,A0173,Universidade do Porto (UP),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28113,EXT
+A0783,A0783,Universidade Estadual de Feira de Santana (UEFS),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28113,BA
+A0361,A0361,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28114,CE
+A0464,A0464,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28114,CE
+A0495,A0495,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28114,CE
+A0627,A0627,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28114,CE
+A0467,A0467,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28114,CE
+A0131,A0131,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28115,RJ
+A0788,A0788,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28115,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28115,RJ
+A0048,A0048,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28115,RJ
+A0504,A0504,Instituto Federal Catarinense (IFC) | Universidade Federal do Paraná (UFPR),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28116,SC
+A0608,A0608,Universidade Federal do Paraná (UFPR),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28116,PR
+A0571,A0571,Universidade Federal do Rio de Janeiro (UFRJ) | Centro Universitário de Volta Redonda (UNIFOA) | Fundação de Apoio à Escola Técnica (FAETEC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28117,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28117,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28117,RJ
+A0007,A0007,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28118,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28118,BA
+A0333,A0333,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28119,CE
+A0518,A0518,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28119,CE
+A0607,A0607,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28119,CE
+A0046,A0046,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28119,CE
+A0224,A0224,Universidade Federal do Ceará (UFC),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28119,CE
+A0787,A0787,Universidade Federal do Pará (UFPA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28120,PA
+A0739,A0739,Universidade Federal do Pará (UFPA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28120,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28120,PA
+A0037,A0037,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28121,RJ
+A0411,A0411,Universidade Federal Fluminense (UFF),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28121,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28121,RJ
+A0636,A0636,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28122,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28122,AM
+A0110,A0110,Samsung Instituto de Desenvolvimento em Informática da Amazônia (SIDIA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28123,AM
+A0355,A0355,Samsung Instituto de Desenvolvimento em Informática da Amazônia (SIDIA),2024,Anais,Artigos de Ideias Inovadoras e Resultados Emergentes,A28123,AM
+A0108,A0108,Colégio Pedro II (CP2) | Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28124,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28124,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28124,RJ
+A0300,A0300,Instituto Federal Farroupilha (IFFar),2024,Anais Estendidos,Desenho de Pesquisa,E28125,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2024,Anais Estendidos,Desenho de Pesquisa,E28125,RS
+A0128,A0128,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais Estendidos,Desenho de Pesquisa,E28126,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais Estendidos,Desenho de Pesquisa,E28126,RJ
+A0207,A0207,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais Estendidos,Desenho de Pesquisa,E28127,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2024,Anais Estendidos,Desenho de Pesquisa,E28127,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28128,RJ
+A0416,A0416,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28128,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28128,RJ
+A0109,A0109,Universidade Estadual de Feira de Santana (UEFS),2024,Anais Estendidos,Desenho de Pesquisa,E28129,BA
+A0143,A0143,Universidade Estadual de Feira de Santana (UEFS),2024,Anais Estendidos,Desenho de Pesquisa,E28129,BA
+A0430,A0430,Universidade Estadual de Feira de Santana (UEFS),2024,Anais Estendidos,Desenho de Pesquisa,E28129,BA
+A0433,A0433,Universidade Estadual de Feira de Santana (UEFS),2024,Anais Estendidos,Desenho de Pesquisa,E28129,BA
+A0173,A0173,Universidade do Porto (UP),2024,Anais Estendidos,Desenho de Pesquisa,E28129,EXT
+A0024,A0024,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28130,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28130,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28130,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28130,RJ
+A0037,A0037,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28131,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28131,RJ
+A0511,A0511,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28132,RJ
+A0294,A0294,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28132,RJ
+A0407,A0407,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28132,RJ
+A0534,A0534,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28132,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28132,RJ
+A0529,A0529,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28133,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28133,RJ
+A0306,A0306,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28133,RJ
+A0445,A0445,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Desenho de Pesquisa,E28133,RJ
+A0035,A0035,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Artigos Internacionais,E28134,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Artigos Internacionais,E28134,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Artigos Internacionais,E28135,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Artigos Internacionais,E28135,BA
+A0590,A0590,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Artigos Internacionais,E28135,BA
+A0316,A0316,Universidade Federal do Mato Grosso (UFMT),2024,Anais Estendidos,Artigos Internacionais,E28135,MT
+A0137,A0137,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28136,RJ
+A0038,A0038,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28136,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28136,RJ
+A0710,A0710,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28137,RJ
+A0038,A0038,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28137,RJ
+A0020,A0020,Universidade Federal de Itajubá (UNIFEI),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28138,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28138,MG
+A0016,A0016,Universidade Federal Fluminense (UFF),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28139,RJ
+A0029,A0029,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28139,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28139,RJ
+A0255,A0255,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28140,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28140,RJ
+A0541,A0541,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28141,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28141,RJ
+A0139,A0139,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E28141,RJ
+A0187,A0187,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28142,RS
+A0177,A0177,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28142,RS
+A0567,A0567,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28142,RS
+A0727,A0727,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28142,RS
+A0024,A0024,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28143,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28143,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28143,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28143,RJ
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0287,A0287,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0296,A0296,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0364,A0364,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0462,A0462,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0231,A0231,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0377,A0377,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0468,A0468,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0731,A0731,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28144,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0066,A0066,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0023,A0023,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0507,A0507,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0666,A0666,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0070,A0070,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28145,PE
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28146,SC
+A0019,A0019,Universidade do Estado de Santa Catarina (UDESC),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28146,SC
+A0031,A0031,Universidade Federal de Santa Catarina (UFSC),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28146,SC
+A0693,A0693,Universidade do Estado de Santa Catarina (UDESC),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28146,SC
+A0177,A0177,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28147,RS
+A0187,A0187,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28147,RS
+A0760,A0760,Universidade Federal de Pelotas (UFPel),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28147,RS
+A0352,A0352,Universidade Federal de Viçosa (UFV),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28147,MG
+A0041,A0041,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28148,RJ
+A0237,A0237,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28148,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28148,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28148,RJ
+A0158,A0158,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28149,RJ
+A0440,A0440,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28149,RJ
+A0243,A0243,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28149,RJ
+A0649,A0649,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0266,A0266,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0317,A0317,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0617,A0617,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0689,A0689,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0066,A0066,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28150,PE
+A0522,A0522,Universidade Federal do Recôncavo da Bahia (UFRB),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28151,BA
+A0251,A0251,Universidade Federal do Recôncavo da Bahia (UFRB),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28151,BA
+A0158,A0158,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28152,RJ
+A0201,A0201,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28152,RJ
+A0203,A0203,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28152,RJ
+A0594,A0594,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28152,RJ
+A0325,A0325,Instituto Federal Farroupilha (IFFar),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28153,RS
+A0281,A0281,Universidade Regional Integrada do Alto Uruguai e das Missões (URI),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28153,RS
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28153,RS
+A0158,A0158,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28154,RJ
+A0201,A0201,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28154,RJ
+A0203,A0203,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28154,RJ
+A0431,A0431,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28154,RJ
+A0277,A0277,Universidade do Estado do Rio de Janeiro (UERJ),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28154,RJ
+A0166,A0166,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0169,A0169,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0062,A0062,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0789,A0789,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28155,PE
+A0169,A0169,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28156,PE
+A0166,A0166,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28156,PE
+A0059,A0059,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28156,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28156,PE
+A0063,A0063,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28156,PE
+A0180,A0180,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28157,PA
+A0690,A0690,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28157,PA
+A0208,A0208,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28157,PA
+A0186,A0186,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28157,PA
+A0208,A0208,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28158,PA
+A0661,A0661,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28158,PA
+A0180,A0180,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28158,PA
+A0186,A0186,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28158,PA
+A0291,A0291,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28158,PA
+A0295,A0295,Universidade Federal do Oeste do Pará (UFOPA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28158,PA
+A0150,A0150,Universidade de São Paulo (USP),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28159,SP
+A0176,A0176,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28159,BA
+A0193,A0193,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28159,BA
+A0176,A0176,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28160,BA
+A0193,A0193,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28160,BA
+A0150,A0150,Universidade de São Paulo (USP),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28160,SP
+A0189,A0189,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE) | Universidade de Pernambuco (UPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28209,PE
+A0058,A0058,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28209,PE
+A0786,A0786,Universidade Federal de Pernambuco (UFPE),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28209,PE
+A0419,A0419,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28209,PE
+A0413,A0413,Universidade Estadual de Campinas (UNICAMP),2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28209,SP
+A0343,A0343,"Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco (IFPE)",2024,Anais Estendidos,"Trilha Colaboração, Sociedade e Extensão",E28209,PE
+A0520,A0520,Petrobras,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28161,RJ
+A0724,A0724,Petrobras,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28161,RJ
+A0552,A0552,Universidade Federal Fluminense (UFF),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28162,RJ
+A0322,A0322,Universidade Federal do Rio de Janeiro (UFRJ),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28162,RJ
+A0122,A0122,Ita House Informática Ltda. ME,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28162,RJ
+A0677,A0677,Instituto de Engenharia Nuclear (IEN),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28162,RJ
+A0222,A0222,Fundação Oswaldo Cruz (Fiocruz),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28162,RJ
+A0718,A0718,Instituto de Defesa Cibernética (IDCiber),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28162,RJ
+A0028,A0028,Universidade Federal do Pará (UFPA) | Zup Innovation,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28163,PA
+A0435,A0435,Universidade Federal do Pará (UFPA) | Zup Innovation,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28163,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28163,PA
+A0042,A0042,Universidade Federal do Pará (UFPA),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28163,PA
+A0028,A0028,Universidade Federal do Pará (UFPA) | Zup Innovation,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28164,PA
+A0699,A0699,Zup Innovation,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28164,SP
+A0501,A0501,Zup Innovation,2024,Anais Estendidos,Trilha de Colaboração na Prática,E28164,SP
+A0229,A0229,Instituto Federal do Rio de Janeiro (IFRJ),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28165,RJ
+A0297,A0297,Instituto Federal do Rio de Janeiro (IFRJ),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28165,RJ
+A0688,A0688,Instituto Federal do Rio de Janeiro (IFRJ),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28165,RJ
+A0758,A0758,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28166,BA
+A0532,A0532,Universidade Federal da Bahia (UFBA),2024,Anais Estendidos,Trilha de Colaboração na Prática,E28166,BA
+A0308,A0308,"Instituto Federal de Educação, Ciência e Tecnologia da Bahia (IFBA)",2024,Anais Estendidos,Trilha de Colaboração na Prática,E28166,BA
+A0581,A0581,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24180,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24180,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24180,MG
+A0027,A0027,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2023,Anais,Artigos Completos,A24181,RJ
+A0734,A0734,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24181,MG
+A0064,A0064,Universidade do Estado de Santa Catarina (UDESC),2023,Anais,Artigos Completos,A24182,SC
+A0078,A0078,Universidade Federal de Santa Catarina (UFSC),2023,Anais,Artigos Completos,A24182,SC
+A0778,A0778,Universidade Federal Fluminense (UFF) | Secretaria Estadual de Polícia Militar do Rio de Janeiro,2023,Anais,Artigos Completos,A24183,RJ
+A0410,A0410,Universidade Federal Fluminense (UFF),2023,Anais,Artigos Completos,A24183,RJ
+A0228,A0228,Universidade Federal Fluminense (UFF),2023,Anais,Artigos Completos,A24183,RJ
+A0459,A0459,Universidade Federal Fluminense (UFF),2023,Anais,Artigos Completos,A24183,RJ
+A0320,A0320,Universidade Federal Fluminense (UFF),2023,Anais,Artigos Completos,A24183,RJ
+A0449,A0449,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24184,BA
+A0035,A0035,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24184,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24184,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24184,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24184,BA
+A0672,A0672,Universidade Federal do Amazonas (UFAM),2023,Anais,Artigos Completos,A24185,AM
+A0026,A0026,Universidade Federal do Amazonas (UFAM),2023,Anais,Artigos Completos,A24185,AM
+A0045,A0045,Universidade Federal do Amazonas (UFAM),2023,Anais,Artigos Completos,A24185,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2023,Anais,Artigos Completos,A24185,AM
+A0101,A0101,Centro Paula Souza (CPS),2023,Anais,Artigos Completos,A24186,SP
+A0121,A0121,Centro Paula Souza (CPS),2023,Anais,Artigos Completos,A24186,SP
+A0478,A0478,Universidade Federal do Paraná (UFPR),2023,Anais,Artigos Completos,A24187,PR
+A0230,A0230,Universidade Tecnológica Federal do Paraná (UTFPR),2023,Anais,Artigos Completos,A24187,PR
+A0395,A0395,Universidade Tecnológica Federal do Paraná (UTFPR),2023,Anais,Artigos Completos,A24187,PR
+A0584,A0584,Universidade Federal do Paraná (UFPR),2023,Anais,Artigos Completos,A24187,PR
+A0514,A0514,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24188,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24188,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24188,BA
+A0035,A0035,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24188,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2023,Anais,Artigos Completos,A24188,BA
+A0303,A0303,Instituto de Pesquisas Tecnológicas (IPT),2023,Anais,Artigos Completos,A24189,SP
+A0218,A0218,Instituto de Pesquisas Tecnológicas (IPT),2023,Anais,Artigos Completos,A24189,SP
+A0357,A0357,Instituto de Pesquisas Tecnológicas (IPT),2023,Anais,Artigos Completos,A24189,SP
+A0092,A0092,Instituto de Pesquisas Tecnológicas (IPT),2023,Anais,Artigos Completos,A24189,SP
+A0028,A0028,Universidade Federal do Pará (UFPA),2023,Anais,Artigos Completos,A24190,PA
+A0054,A0054,Universidade Federal do Pará (UFPA),2023,Anais,Artigos Completos,A24190,PA
+A0090,A0090,Universidade Federal do Pará (UFPA),2023,Anais,Artigos Completos,A24190,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2023,Anais,Artigos Completos,A24190,PA
+A0042,A0042,Universidade Federal do Pará (UFPA),2023,Anais,Artigos Completos,A24190,PA
+A0195,A0195,Universidade Federal de Minas Gerais (UFMG),2023,Anais,Artigos Completos,A24191,MG
+A0039,A0039,Universidade Federal de Minas Gerais (UFMG),2023,Anais,Artigos Completos,A24191,MG
+A0179,A0179,Universidade Federal de Minas Gerais (UFMG),2023,Anais,Artigos Completos,A24191,MG
+A0172,A0172,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais,Artigos Completos,A24192,RJ
+A0160,A0160,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais,Artigos Completos,A24192,RJ
+A0780,A0780,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais,Artigos Completos,A24192,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais,Artigos Completos,A24192,RJ
+A0145,A0145,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24230,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24230,MG
+A0040,A0040,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24230,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2023,Anais,Artigos Completos,A24230,MG
+A0525,A0525,Universidade do Estado de Santa Catarina (UDESC),2023,Anais,Artigos Completos,A24234,SC
+A0125,A0125,Universidade do Estado de Santa Catarina (UDESC),2023,Anais,Artigos Completos,A24234,SC
+A0569,A0569,Universidade Federal de Santa Catarina (UFSC),2023,Anais,Artigos Completos,A24234,SC
+A0050,A0050,Universidade do Estado de Santa Catarina (UDESC),2023,Anais,Artigos Completos,A24234,SC
+A0773,A0773,Universidade de Fortaleza (UNIFOR),2023,Anais,Artigos Completos,A24235,CE
+A0751,A0751,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2023,Anais Estendidos,Desenho de Pesquisa,E24213,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2023,Anais Estendidos,Desenho de Pesquisa,E24213,RJ
+A0117,A0117,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2023,Anais Estendidos,Desenho de Pesquisa,E24214,MG
+A0012,A0012,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2023,Anais Estendidos,Desenho de Pesquisa,E24214,MG
+A0555,A0555,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2023,Anais Estendidos,Desenho de Pesquisa,E24215,MG
+A0012,A0012,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2023,Anais Estendidos,Desenho de Pesquisa,E24215,MG
+A0589,A0589,Universidade Federal da Bahia (UFBA),2023,Anais Estendidos,Desenho de Pesquisa,E24216,BA
+A0017,A0017,Instituto Federal Farroupilha (IFFar),2023,Anais Estendidos,Desenho de Pesquisa,E24216,RS
+A0077,A0077,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Desenho de Pesquisa,E24217,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Desenho de Pesquisa,E24217,RJ
+A0095,A0095,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Desenho de Pesquisa,E24218,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Desenho de Pesquisa,E24218,RJ
+A0025,A0025,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Desenho de Pesquisa,E24218,RJ
+A0073,A0073,Indiana University Bloomington,2023,Anais Estendidos,Artigos Internacionais,E24222,EXT
+A0004,A0004,Universidade Federal do Pará (UFPA),2023,Anais Estendidos,Artigos Internacionais,E24222,PA
+A0012,A0012,Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2023,Anais Estendidos,Artigos Internacionais,E24222,MG
+A0032,A0032,Fundação Getulio Vargas - Rio de Janeiro (FGV-RJ),2023,Anais Estendidos,Artigos Internacionais,E24222,RJ
+A0683,A0683,University of Copenhagen,2023,Anais Estendidos,Artigos Internacionais,E24222,EXT
+A0094,A0094,Northern Arizona University (NAU),2023,Anais Estendidos,Artigos Internacionais,E24223,EXT
+A0402,A0402,Instituto Federal da Paraíba (IFPB),2023,Anais Estendidos,Artigos Internacionais,E24224,PB
+A0223,A0223,Universidade Federal de Pernambuco (UFPE),2023,Anais Estendidos,Artigos Internacionais,E24224,PE
+A0089,A0089,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Artigos Internacionais,E24225,RJ
+A0139,A0139,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Artigos Internacionais,E24225,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Artigos Internacionais,E24225,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Artigos Internacionais,E24225,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Artigos Internacionais,E24225,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Artigos Internacionais,E24225,RJ
+A0195,A0195,Universidade Federal de Minas Gerais (UFMG),2023,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E24226,MG
+A0179,A0179,Universidade Federal de Minas Gerais (UFMG),2023,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E24226,MG
+A0160,A0160,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E24227,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E24227,RJ
+A0172,A0172,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E24228,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,"Concurso de Teses, Dissertações e TCCs em Sistemas Colaborativos",E24228,RJ
+A0245,A0245,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Minicurso,E24229,RJ
+A0346,A0346,Universidade Federal do Estado do Rio de Janeiro (UNIRIO) | Colégio Pedro II (CP2),2023,Anais Estendidos,Minicurso,E24229,RJ
+A0025,A0025,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Minicurso,E24229,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Minicurso,E24229,RJ
+A0016,A0016,Universidade Federal Fluminense (UFF),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25651,RJ
+A0084,A0084,Universidade Federal Fluminense (UFF),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25651,RJ
+A0392,A0392,Universidade Federal Fluminense (UFF),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25651,RJ
+A0029,A0029,Universidade do Estado do Rio de Janeiro (UERJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25651,RJ
+A0024,A0024,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25652,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25652,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25652,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25652,RJ
+A0633,A0633,Universidade Federal Fluminense (UFF),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25653,RJ
+A0776,A0776,Universidade Federal do Mato Grosso (UFMT),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25653,MT
+A0084,A0084,Universidade Federal Fluminense (UFF),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25653,RJ
+A0077,A0077,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25654,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2023,Anais Estendidos,Workshop BR-CHI de Pesquisa e Colaboração,E25654,RJ
+A0077,A0077,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19469,RJ
+A0095,A0095,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19469,RJ
+A0122,A0122,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19469,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19469,RJ
+A0025,A0025,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19469,RJ
+A0086,A0086,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0521,A0521,Embrapa Gado de Leite,2022,Anais,Artigos Completos,A19470,MG
+A0040,A0040,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0427,A0427,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0192,A0192,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0190,A0190,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19470,MG
+A0192,A0192,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0628,A0628,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0596,A0596,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0040,A0040,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0086,A0086,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0190,A0190,Universidade Federal de Juiz de Fora (UFJF),2022,Anais,Artigos Completos,A19471,MG
+A0115,A0115,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19472,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19472,SC
+A0106,A0106,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19472,SC
+A0053,A0053,Federal Institute of Pará (IFPA),2022,Anais,Artigos Completos,A19473,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19473,PA
+A0017,A0017,Pontifical Catholic University of Rio Grande do Sul (PUCRS) | Instituto Federal Farroupilha (IFFar),2022,Anais,Artigos Completos,A19474,RS
+A0565,A0565,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2022,Anais,Artigos Completos,A19474,RS
+A0043,A0043,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2022,Anais,Artigos Completos,A19474,RS
+A0045,A0045,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19474,AM
+A0516,A0516,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19475,SC
+A0125,A0125,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19475,SC
+A0104,A0104,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19475,SC
+A0050,A0050,Universidade do Estado de Santa Catarina (UDESC),2022,Anais,Artigos Completos,A19475,SC
+A0390,A0390,Universidade Federal de Itajubá (UNIFEI),2022,Anais,Artigos Completos,A19476,MG
+A0020,A0020,Universidade Federal de Itajubá (UNIFEI),2022,Anais,Artigos Completos,A19476,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2022,Anais,Artigos Completos,A19476,MG
+A0036,A0036,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19477,BA
+A0171,A0171,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19477,BA
+A0123,A0123,Universidade Federal da Bahia (UFBA) | London School of Economics and Political Science (LSE),2022,Anais,Artigos Completos,A19477,BA
+A0111,A0111,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19477,BA
+A0107,A0107,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19477,BA
+A0448,A0448,Swedish University of Agricultural Sciences (SLU),2022,Anais,Artigos Completos,A19477,EXT
+A0132,A0132,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19477,BA
+A0634,A0634,Universidade Federal Rural de Pernambuco (UFRPE),2022,Anais,Artigos Completos,A19478,PE
+A0418,A0418,Universidade Federal Rural de Pernambuco (UFRPE),2022,Anais,Artigos Completos,A19478,PE
+A0028,A0028,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19479,PA
+A0090,A0090,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19479,PA
+A0227,A0227,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19479,PA
+A0248,A0248,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19479,PA
+A0054,A0054,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19479,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19479,PA
+A0708,A0708,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19480,PA
+A0032,A0032,Fundação Getulio Vargas - São Paulo (FGV-SP),2022,Anais,Artigos Completos,A19480,SP
+A0012,A0012,SoftDesign,2022,Anais,Artigos Completos,A19480,RS
+A0004,A0004,Universidade Federal do Pará (UFPA),2022,Anais,Artigos Completos,A19480,PA
+A0026,A0026,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19481,AM
+A0045,A0045,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19481,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19481,AM
+A0289,A0289,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0110,A0110,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0026,A0026,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0113,A0113,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0135,A0135,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0056,A0056,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2022,Anais,Artigos Completos,A19482,AM
+A0171,A0171,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19483,BA
+A0036,A0036,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19483,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19483,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19483,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2022,Anais,Artigos Completos,A19483,BA
+A0586,A0586,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19484,RJ
+A0497,A0497,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19484,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19484,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais,Artigos Completos,A19484,RJ
+A0388,A0388,Universidade do Estado do Rio de Janeiro (UERJ),2022,Anais,Artigos Completos,A19484,RJ
+A0049,A0049,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2022,Anais,Artigos Completos,A19485,RJ
+A0262,A0262,Universidade Federal do Estado do Rio de Janeiro (UNIRIO) | Universidade do Estado do Rio de Janeiro (UERJ),2022,Anais,Artigos Completos,A19485,RJ
+A0319,A0319,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2022,Anais,Artigos Completos,A19485,RJ
+A0220,A0220,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2022,Anais,Artigos Completos,A19485,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2022,Anais,Artigos Completos,A19485,RJ
+A0604,A0604,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais Estendidos,Desenho de Pesquisa,E19325,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais Estendidos,Desenho de Pesquisa,E19325,RJ
+A0055,A0055,Universidade Federal do Amazonas (UFAM),2022,Anais Estendidos,Desenho de Pesquisa,E19326,AM
+A0091,A0091,Universidade Federal do Amazonas (UFAM),2022,Anais Estendidos,Desenho de Pesquisa,E19326,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2022,Anais Estendidos,Desenho de Pesquisa,E19326,AM
+A0037,A0037,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais Estendidos,Desenho de Pesquisa,E19327,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2022,Anais Estendidos,Desenho de Pesquisa,E19327,RJ
+A0576,A0576,Universidade Federal do Paraná (UFPR),2022,Anais Estendidos,Desenho de Pesquisa,E19328,PR
+A0196,A0196,Universidade Federal do Paraná (UFPR),2022,Anais Estendidos,Desenho de Pesquisa,E19328,PR
+A0209,A0209,Instituto Nacional de Educação de Surdos (INES),2022,Anais Estendidos,Desenho de Pesquisa,E19328,RJ
+A0575,A0575,Universidade Federal do Paraná (UFPR) | Universidade Federal de Mato Grosso do Sul (UFMS),2022,Anais Estendidos,Desenho de Pesquisa,E19329,PR
+A0196,A0196,Universidade Federal do Paraná (UFPR),2022,Anais Estendidos,Desenho de Pesquisa,E19329,PR
+A0209,A0209,Instituto Nacional de Educação de Surdos (INES),2022,Anais Estendidos,Desenho de Pesquisa,E19329,RJ
+A0239,A0239,Universidade Estadual de Maringá (UEM),2022,Anais Estendidos,Desenho de Pesquisa,E19330,PR
+A0453,A0453,Universidade Tecnológica Federal do Paraná (UTFPR),2022,Anais Estendidos,Desenho de Pesquisa,E19330,PR
+A0022,A0022,Universidade Tecnológica Federal do Paraná (UTFPR),2022,Anais Estendidos,Desenho de Pesquisa,E19330,PR
+A0750,A0750,Universidade Estadual de Maringá (UEM),2022,Anais Estendidos,Desenho de Pesquisa,E19331,PR
+A0790,A0790,Universidade Federal do Pampa (UNIPAMPA),2022,Anais Estendidos,Desenho de Pesquisa,E19331,RS
+A0762,A0762,Universidade Estadual de Maringá (UEM),2022,Anais Estendidos,Desenho de Pesquisa,E19331,PR
+A0022,A0022,Universidade Tecnológica Federal do Paraná (UTFPR),2022,Anais Estendidos,Desenho de Pesquisa,E19331,PR
+A0537,A0537,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2022,Anais Estendidos,Desenho de Pesquisa,E19332,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2022,Anais Estendidos,Desenho de Pesquisa,E19332,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais,Artigos Completos,A16016,RJ
+A0027,A0027,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais,Artigos Completos,A16016,RJ
+A0675,A0675,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais,Artigos Completos,A16016,RJ
+A0629,A0629,Federal University of Piauí (UFPI),2021,Anais,Artigos Completos,A16017,PI
+A0476,A0476,Cesar School | Instituto Federal do Piauí (IFPI),2021,Anais,Artigos Completos,A16018,PE
+A0434,A0434,Cesar School,2021,Anais,Artigos Completos,A16018,PE
+A0652,A0652,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais,Artigos Completos,A16019,RJ
+A0027,A0027,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais,Artigos Completos,A16019,RJ
+A0048,A0048,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais,Artigos Completos,A16019,RJ
+A0233,A0233,Centro Universitário de Maringá (Unicesumar),2021,Anais,Artigos Completos,A16020,PR
+A0664,A0664,Centro Universitário de Maringá (Unicesumar),2021,Anais,Artigos Completos,A16020,PR
+A0267,A0267,Centro Universitário de Maringá (Unicesumar),2021,Anais,Artigos Completos,A16020,PR
+A0729,A0729,Universidade Estadual do Ceará (UECE),2021,Anais,Artigos Completos,A16021,CE
+A0163,A0163,Universidade Federal do Ceará (UFC),2021,Anais,Artigos Completos,A16021,CE
+A0205,A0205,Universidade Estadual do Ceará (UECE),2021,Anais,Artigos Completos,A16021,CE
+A0638,A0638,Universidade Estadual do Ceará (UECE),2021,Anais,Artigos Completos,A16021,CE
+A0673,A0673,Universidade Estadual do Ceará (UECE),2021,Anais,Artigos Completos,A16021,CE
+A0191,A0191,Universidade Estadual do Ceará (UECE),2021,Anais,Artigos Completos,A16021,CE
+A0030,A0030,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais,Artigos Completos,A16022,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais,Artigos Completos,A16022,RJ
+A0099,A0099,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais,Artigos Completos,A16022,RJ
+A0100,A0100,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais,Artigos Completos,A16022,RJ
+A0086,A0086,Universidade Federal de Juiz de Fora (UFJF),2021,Anais,Artigos Completos,A16023,MG
+A0133,A0133,Universidade Federal da Bahia (UFBA),2021,Anais,Artigos Completos,A16023,BA
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2021,Anais,Artigos Completos,A16023,MG
+A0336,A0336,Universidade Federal do Pará (UFPA),2021,Anais,Artigos Completos,A16024,PA
+A0028,A0028,Universidade Federal do Pará (UFPA),2021,Anais,Artigos Completos,A16024,PA
+A0012,A0012,Universidade Federal do Pará (UFPA),2021,Anais,Artigos Completos,A16024,PA
+A0073,A0073,Universidade Federal do Pará (UFPA),2021,Anais,Artigos Completos,A16024,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2021,Anais,Artigos Completos,A16024,PA
+A0630,A0630,Universidade Federal da Bahia (UFBA),2021,Anais,Artigos Completos,A16025,BA
+A0284,A0284,Universidade Federal da Bahia (UFBA),2021,Anais,Artigos Completos,A16025,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2021,Anais,Artigos Completos,A16025,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2021,Anais,Artigos Completos,A16025,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2021,Anais,Artigos Completos,A16025,BA
+A0055,A0055,Universidade Federal do Amazonas (UFAM),2021,Anais,Artigos Completos,A16026,AM
+A0091,A0091,Universidade Federal do Amazonas (UFAM),2021,Anais,Artigos Completos,A16026,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2021,Anais,Artigos Completos,A16026,AM
+A0115,A0115,Universidade do Estado de Santa Catarina (UDESC),2021,Anais Estendidos,Desenho de Pesquisa,E16027,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2021,Anais Estendidos,Desenho de Pesquisa,E16027,SC
+A0106,A0106,Universidade do Estado de Santa Catarina (UDESC),2021,Anais Estendidos,Desenho de Pesquisa,E16027,SC
+A0031,A0031,Universidade Federal de Santa Catarina (UFSC),2021,Anais Estendidos,Desenho de Pesquisa,E16027,SC
+A0644,A0644,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16028,RJ
+A0728,A0728,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16028,RJ
+A0149,A0149,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16028,RJ
+A0003,A0003,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16028,RJ
+A0205,A0205,Universidade Estadual do Ceará (UECE),2021,Anais Estendidos,Desenho de Pesquisa,E16029,CE
+A0163,A0163,Universidade Federal do Ceará (UFC),2021,Anais Estendidos,Desenho de Pesquisa,E16029,CE
+A0701,A0701,Universidade Estadual do Ceará (UECE),2021,Anais Estendidos,Desenho de Pesquisa,E16029,CE
+A0704,A0704,Universidade Estadual do Ceará (UECE),2021,Anais Estendidos,Desenho de Pesquisa,E16029,CE
+A0191,A0191,Universidade Estadual do Ceará (UECE),2021,Anais Estendidos,Desenho de Pesquisa,E16029,CE
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16030,RJ
+A0080,A0080,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16030,RJ
+A0003,A0003,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16030,RJ
+A0016,A0016,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16030,RJ
+A0114,A0114,"Universidade Federal do Rio de Janeiro (UFRJ) | Instituto Federal de Educação, Ciência e Tecnologia Baiano (IF Baiano)",2021,Anais Estendidos,Desenho de Pesquisa,E16031,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16031,RJ
+A0016,A0016,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Desenho de Pesquisa,E16032,RJ
+A0420,A0420,Universidade de Brasília (UnB),2021,Anais Estendidos,Desenho de Pesquisa,E16033,DF
+A0385,A0385,Universidade de Brasília (UnB),2021,Anais Estendidos,Desenho de Pesquisa,E16033,DF
+A0127,A0127,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais Estendidos,Desenho de Pesquisa,E16034,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais Estendidos,Desenho de Pesquisa,E16034,RJ
+A0242,A0242,Universidade Federal da Bahia (UFBA),2021,Anais Estendidos,Desenho de Pesquisa,E16035,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2021,Anais Estendidos,Desenho de Pesquisa,E16035,BA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2021,Anais Estendidos,Desenho de Pesquisa,E16035,BA
+A0010,A0010,Universidade Federal da Bahia (UFBA),2021,Anais Estendidos,Desenho de Pesquisa,E16035,BA
+A0149,A0149,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Pesquisas em andamento,E16036,RJ
+A0003,A0003,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Pesquisas em andamento,E16036,RJ
+A0657,A0657,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais Estendidos,Pesquisas em andamento,E16037,RJ
+A0105,A0105,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais Estendidos,Pesquisas em andamento,E16037,RJ
+A0549,A0549,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais Estendidos,Pesquisas em andamento,E16037,RJ
+A0261,A0261,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16038,PA
+A0741,A0741,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16038,PA
+A0697,A0697,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16038,PA
+A0075,A0075,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16038,PA
+A0149,A0149,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Pesquisas em andamento,E16039,RJ
+A0003,A0003,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Pesquisas em andamento,E16039,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2021,Anais Estendidos,Pesquisas em andamento,E16039,RJ
+A0005,A0005,Universidade Federal da Bahia (UFBA),2021,Anais Estendidos,Pesquisas em andamento,E16039,BA
+A0057,A0057,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16040,RJ
+A0038,A0038,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16040,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16040,RJ
+A0103,A0103,Instituto Federal do Rio de Janeiro (IFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16041,RJ
+A0554,A0554,Instituto Federal do Rio de Janeiro (IFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16041,RJ
+A0582,A0582,Instituto Federal do Rio de Janeiro (IFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16041,RJ
+A0774,A0774,Instituto Federal do Rio de Janeiro (IFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16041,RJ
+A0548,A0548,Instituto Federal do Rio de Janeiro (IFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16041,RJ
+A0526,A0526,Universidade Feevale,2021,Anais Estendidos,Pesquisas em andamento,E16042,RS
+A0670,A0670,Universidade Feevale,2021,Anais Estendidos,Pesquisas em andamento,E16042,RS
+A0020,A0020,Universidade Federal de Itajubá (UNIFEI),2021,Anais Estendidos,Pesquisas em andamento,E16043,MG
+A0047,A0047,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16043,RJ
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2021,Anais Estendidos,Pesquisas em andamento,E16043,MG
+A0073,A0073,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16044,PA
+A0012,A0012,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16044,PA
+A0032,A0032,Fundação Getulio Vargas - São Paulo (FGV-SP),2021,Anais Estendidos,Pesquisas em andamento,E16044,SP
+A0004,A0004,Universidade Federal do Pará (UFPA),2021,Anais Estendidos,Pesquisas em andamento,E16044,PA
+A0112,A0112,Universidade Federal da Bahia (UFBA) | Instituto Federal de Sergipe (IFS),2021,Anais Estendidos,Pesquisas em andamento,E16045,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2021,Anais Estendidos,Pesquisas em andamento,E16045,BA
+A0252,A0252,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16046,RJ
+A0024,A0024,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16046,RJ
+A0668,A0668,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16046,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16046,RJ
+A0003,A0003,Universidade Federal Rural do Rio de Janeiro (UFRRJ),2021,Anais Estendidos,Pesquisas em andamento,E16046,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2021,Anais Estendidos,Pesquisas em andamento,E16046,RJ
+A0572,A0572,Universidade de Fortaleza (UNIFOR),2021,Anais Estendidos,Relatos da indústria,E16047,CE
+A0777,A0777,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Desenho de Pesquisa,A7797,RJ
+A0347,A0347,Universidade Federal Fluminense (UFF),2019,Anais,Desenho de Pesquisa,A7798,RJ
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Desenho de Pesquisa,A7798,RJ
+A0769,A0769,Universidade Federal Fluminense (UFF),2019,Anais,Desenho de Pesquisa,A7798,RJ
+A0562,A0562,Universidade do Estado de Santa Catarina (UDESC),2019,Anais,Desenho de Pesquisa,A7799,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2019,Anais,Desenho de Pesquisa,A7799,SC
+A0019,A0019,Universidade do Estado de Santa Catarina (UDESC),2019,Anais,Desenho de Pesquisa,A7799,SC
+A0027,A0027,Universidade Federal do Estado do Rio de Janeiro (UNIRIO) | Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,RJ
+A0421,A0421,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0457,A0457,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0635,A0635,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0740,A0740,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0285,A0285,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0286,A0286,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0326,A0326,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0651,A0651,Faculdades Integradas Vianna Júnior (FIVJ),2019,Anais,Desenho de Pesquisa,A7800,MG
+A0288,A0288,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais,Desenho de Pesquisa,A7801,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais,Desenho de Pesquisa,A7801,RJ
+A0012,A0012,Universidade Federal do Pará (UFPA),2019,Anais,Desenho de Pesquisa,A7802,PA
+A0087,A0087,Universidade Federal do Pará (UFPA),2019,Anais,Desenho de Pesquisa,A7802,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2019,Anais,Desenho de Pesquisa,A7802,PA
+A0007,A0007,Universidade Federal da Bahia (UFBA),2019,Anais,Desenho de Pesquisa,A7803,BA
+A0005,A0005,Universidade Federal da Bahia (UFBA),2019,Anais,Desenho de Pesquisa,A7803,BA
+A0524,A0524,Empresa Municipal de Informática (Emprel),2019,Anais,Pesquisas em andamento,A7804,PE
+A0023,A0023,Universidade Federal de Pernambuco (UFPE),2019,Anais,Pesquisas em andamento,A7804,PE
+A0265,A0265,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais,Pesquisas em andamento,A7805,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais,Pesquisas em andamento,A7805,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais,Pesquisas em andamento,A7805,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais,Pesquisas em andamento,A7805,MG
+A0519,A0519,Universidade Federal de Itajubá (UNIFEI),2019,Anais,Pesquisas em andamento,A7806,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2019,Anais,Pesquisas em andamento,A7806,MG
+A0432,A0432,Universidade Federal de Itajubá (UNIFEI),2019,Anais,Pesquisas em andamento,A7806,MG
+A0682,A0682,Universidade Federal de Itajubá (UNIFEI),2019,Anais,Pesquisas em andamento,A7806,MG
+A0643,A0643,Universidade Federal de Itajubá (UNIFEI),2019,Anais,Pesquisas em andamento,A7806,MG
+A0369,A0369,Universidade Federal de Itajubá (UNIFEI),2019,Anais,Pesquisas em andamento,A7806,MG
+A0381,A0381,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas em andamento,A7807,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas em andamento,A7807,RJ
+A0145,A0145,Universidade Federal de Juiz de Fora (UFJF),2019,Anais,Pesquisas em andamento,A7808,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2019,Anais,Pesquisas em andamento,A7808,MG
+A0492,A0492,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas em andamento,A7809,RJ
+A0044,A0044,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas em andamento,A7809,RJ
+A0037,A0037,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais,Pesquisas em andamento,A7810,RJ
+A0598,A0598,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas em andamento,A7810,RJ
+A0212,A0212,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais,Pesquisas em andamento,A7811,RN
+A0184,A0184,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais,Pesquisas em andamento,A7811,RN
+A0197,A0197,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais,Pesquisas em andamento,A7811,RN
+A0004,A0004,Universidade Federal do Pará (UFPA),2019,Anais,Pesquisas em andamento,A7811,PA
+A0182,A0182,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais,Pesquisas em andamento,A7811,RN
+A0112,A0112,Instituto Federal de Sergipe (IFS) | Universidade Federal da Bahia (UFBA),2019,Anais,Pesquisas em andamento,A7812,SE
+A0005,A0005,Universidade Federal da Bahia (UFBA),2019,Anais,Pesquisas em andamento,A7812,BA
+A0101,A0101,Centro Paula Souza (CPS),2019,Anais,Pesquisas em andamento,A7813,SP
+A0121,A0121,Centro Paula Souza (CPS),2019,Anais,Pesquisas em andamento,A7813,SP
+A0631,A0631,Universidade Tecnológica Federal do Paraná (UTFPR),2019,Anais,Pesquisas em andamento,A7814,PR
+A0404,A0404,Universidade Tecnológica Federal do Paraná (UTFPR),2019,Anais,Pesquisas em andamento,A7814,PR
+A0641,A0641,Universidade Federal do Amazonas (UFAM),2019,Anais,Pesquisas em andamento,A7815,AM
+A0056,A0056,Universidade Federal do Amazonas (UFAM),2019,Anais,Pesquisas em andamento,A7815,AM
+A0135,A0135,Universidade Federal do Amazonas (UFAM),2019,Anais,Pesquisas em andamento,A7815,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2019,Anais,Pesquisas em andamento,A7815,AM
+A0103,A0103,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7816,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7816,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais,Pesquisas finalizadas,A7816,RJ
+A0714,A0714,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7817,RJ
+A0126,A0126,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7817,RJ
+A0553,A0553,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7818,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7818,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais,Pesquisas finalizadas,A7818,RJ
+A0202,A0202,IBM Research AI,2019,Anais,Pesquisas finalizadas,A7819,SP
+A0206,A0206,University of North Carolina-Chapel Hill,2019,Anais,Pesquisas finalizadas,A7819,EXT
+A0072,A0072,Instituto Tecnológico de Aeronáutica (ITA),2019,Anais,Pesquisas finalizadas,A7819,SP
+A0013,A0013,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais,Pesquisas finalizadas,A7820,RJ
+A0029,A0029,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais,Pesquisas finalizadas,A7820,RJ
+A0174,A0174,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas finalizadas,A7821,RJ
+A0400,A0400,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas finalizadas,A7821,RJ
+A0052,A0052,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas finalizadas,A7822,RJ
+A0698,A0698,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas finalizadas,A7822,RJ
+A0051,A0051,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas finalizadas,A7822,RJ
+A0387,A0387,Universidade Federal Fluminense (UFF),2019,Anais,Pesquisas finalizadas,A7822,RJ
+A0311,A0311,Universidade Estadual do Oeste do Paraná (UNIOESTE),2019,Anais,Pesquisas finalizadas,A7822,PR
+A0366,A0366,Universidade Federal do Mato Grosso (UFMT),2019,Anais,Pesquisas finalizadas,A7822,MT
+A0371,A0371,Universidade Federal Fluminense (UFF) | Instituto Federal de Mato Grosso (IFMT),2019,Anais Estendidos,Desenho de Pesquisa,E8342,RJ
+A0096,A0096,Universidade Federal Fluminense (UFF),2019,Anais Estendidos,Desenho de Pesquisa,E8342,RJ
+A0588,A0588,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais Estendidos,Desenho de Pesquisa,E8343,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais Estendidos,Desenho de Pesquisa,E8343,RJ
+A0331,A0331,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Desenho de Pesquisa,E8344,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Desenho de Pesquisa,E8344,SC
+A0379,A0379,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8345,RJ
+A0391,A0391,Instituto Militar de Engenharia (IME),2019,Anais Estendidos,Desenho de Pesquisa,E8346,RJ
+A0194,A0194,Instituto Militar de Engenharia (IME),2019,Anais Estendidos,Desenho de Pesquisa,E8346,RJ
+A0037,A0037,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8347,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8347,RJ
+A0723,A0723,Universidade Federal Fluminense (UFF),2019,Anais Estendidos,Desenho de Pesquisa,E8347,RJ
+A0315,A0315,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8348,RJ
+A0264,A0264,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8348,RJ
+A0178,A0178,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8348,RJ
+A0129,A0129,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8349,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8349,RJ
+A0120,A0120,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8350,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Desenho de Pesquisa,E8350,RJ
+A0566,A0566,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8351,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8351,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8351,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8351,MG
+A0761,A0761,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8352,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8352,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8352,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8352,MG
+A0583,A0583,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8353,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8353,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8353,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2019,Anais Estendidos,Pesquisas em andamento,E8353,MG
+A0225,A0225,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Pesquisas em andamento,E8354,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Pesquisas em andamento,E8354,SC
+A0087,A0087,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8355,PA
+A0012,A0012,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8355,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8355,PA
+A0217,A0217,Instituto Militar de Engenharia (IME),2019,Anais Estendidos,Pesquisas em andamento,E8356,RJ
+A0194,A0194,Instituto Militar de Engenharia (IME),2019,Anais Estendidos,Pesquisas em andamento,E8356,RJ
+A0185,A0185,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8357,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8357,PA
+A0075,A0075,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8357,PA
+A0104,A0104,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Pesquisas em andamento,E8358,SC
+A0050,A0050,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Pesquisas em andamento,E8358,SC
+A0270,A0270,Universidade do Estado de Santa Catarina (UDESC),2019,Anais Estendidos,Pesquisas em andamento,E8358,SC
+A0127,A0127,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais Estendidos,Pesquisas em andamento,E8359,RJ
+A0009,A0009,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2019,Anais Estendidos,Pesquisas em andamento,E8359,RJ
+A0573,A0573,Faculdade de Tecnologia de Bragança Paulista (FATEC),2019,Anais Estendidos,Pesquisas em andamento,E8360,SP
+A0706,A0706,"Instituto Federal de Educação, Ciência e Tecnologia de São Paulo (IFSP)",2019,Anais Estendidos,Pesquisas em andamento,E8360,SP
+A0656,A0656,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8361,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8361,RJ
+A0038,A0038,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8361,RJ
+A0782,A0782,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8362,RJ
+A0178,A0178,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8362,RJ
+A0038,A0038,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8362,RJ
+A0020,A0020,Universidade Federal de Itajubá (UNIFEI),2019,Anais Estendidos,Pesquisas em andamento,E8363,MG
+A0018,A0018,Universidade Federal de Itajubá (UNIFEI),2019,Anais Estendidos,Pesquisas em andamento,E8363,MG
+A0477,A0477,Universidade de Passo Fundo (UPF),2019,Anais Estendidos,Pesquisas em andamento,E8364,RS
+A0226,A0226,Universidade de Passo Fundo (UPF),2019,Anais Estendidos,Pesquisas em andamento,E8364,RS
+A0012,A0012,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8364,PA
+A0197,A0197,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais Estendidos,Pesquisas em andamento,E8365,RN
+A0212,A0212,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais Estendidos,Pesquisas em andamento,E8365,RN
+A0182,A0182,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais Estendidos,Pesquisas em andamento,E8365,RN
+A0032,A0032,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais Estendidos,Pesquisas em andamento,E8365,RN
+A0184,A0184,Universidade Federal do Rio Grande do Norte (UFRN),2019,Anais Estendidos,Pesquisas em andamento,E8365,RN
+A0004,A0004,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8365,PA
+A0097,A0097,Universidade Federal de Pernambuco (UFPE),2019,Anais Estendidos,Pesquisas em andamento,E8365,PE
+A0639,A0639,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8366,RJ
+A0016,A0016,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas em andamento,E8366,RJ
+A0075,A0075,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8367,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8367,PA
+A0185,A0185,Universidade Federal do Pará (UFPA),2019,Anais Estendidos,Pesquisas em andamento,E8367,PA
+A0561,A0561,Universidade Federal Fluminense (UFF),2019,Anais Estendidos,Pesquisas em andamento,E8368,RJ
+A0174,A0174,Universidade Federal Fluminense (UFF),2019,Anais Estendidos,Pesquisas em andamento,E8368,RJ
+A0471,A0471,Cisco Systems-RTP,2019,Anais Estendidos,Pesquisas finalizadas,E8369,EXT
+A0202,A0202,IBM,2019,Anais Estendidos,Pesquisas finalizadas,E8369,SP
+A0206,A0206,University of North Carolina-Chapel Hill,2019,Anais Estendidos,Pesquisas finalizadas,E8369,EXT
+A0030,A0030,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas finalizadas,E8370,RJ
+A0011,A0011,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas finalizadas,E8370,RJ
+A0100,A0100,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas finalizadas,E8370,RJ
+A0099,A0099,Universidade Federal do Rio de Janeiro (UFRJ),2019,Anais Estendidos,Pesquisas finalizadas,E8370,RJ
+A0138,A0138,Universidade do Estado de Santa Catarina (UDESC),2017,Anais,Artigos,A9953,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2017,Anais,Artigos,A9953,SC
+A0019,A0019,Universidade do Estado de Santa Catarina (UDESC),2017,Anais,Artigos,A9953,SC
+A0031,A0031,Universidade Federal de Santa Catarina (UFSC),2017,Anais,Artigos,A9953,SC
+A0394,A0394,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9954,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9954,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9954,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9954,MG
+A0373,A0373,Universidade do Estado do Amazonas (UEA),2017,Anais,Artigos,A9955,AM
+A0546,A0546,Universidade do Estado do Amazonas (UEA),2017,Anais,Artigos,A9955,AM
+A0564,A0564,Universidade do Estado do Amazonas (UEA),2017,Anais,Artigos,A9955,AM
+A0763,A0763,Samsung Ocean Center,2017,Anais,Artigos,A9955,AM
+A0705,A0705,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9956,AM
+A0168,A0168,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9956,AM
+A0141,A0141,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9956,AM
+A0183,A0183,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9956,AM
+A0067,A0067,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9956,AM
+A0509,A0509,Universidade Federal do Amazonas (UFAM) | Samsung Instituto de Desenvolvimento em Informática da Amazônia (SIDIA),2017,Anais,Artigos,A9957,AM
+A0067,A0067,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9957,AM
+A0259,A0259,Pontifícia Universidade Católica de Minas Gerais (PUC Minas),2017,Anais,Artigos,A9958,MG
+A0375,A0375,Pontifícia Universidade Católica de Minas Gerais (PUC Minas),2017,Anais,Artigos,A9958,MG
+A0545,A0545,Pontifícia Universidade Católica de Minas Gerais (PUC Minas),2017,Anais,Artigos,A9958,MG
+A0578,A0578,Pontifícia Universidade Católica de Minas Gerais (PUC Minas),2017,Anais,Artigos,A9958,MG
+A0685,A0685,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9959,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9959,MG
+A0040,A0040,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9959,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9959,MG
+A0068,A0068,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9959,MG
+A0085,A0085,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9959,MG
+A0535,A0535,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9960,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9960,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9960,MG
+A0068,A0068,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9960,MG
+A0040,A0040,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9960,MG
+A0085,A0085,Universidade Federal de Juiz de Fora (UFJF),2017,Anais,Artigos,A9960,MG
+A0082,A0082,Universidade Federal de Minas Gerais (UFMG),2017,Anais,Artigos,A9961,MG
+A0039,A0039,Universidade Federal de Minas Gerais (UFMG),2017,Anais,Artigos,A9961,MG
+A0446,A0446,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9962,AM
+A0168,A0168,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9962,AM
+A0183,A0183,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9962,AM
+A0067,A0067,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9962,AM
+A0757,A0757,Universidade Federal de Campina Grande (UFCG),2017,Anais,Artigos,A9963,PB
+A0479,A0479,Universidade Federal de Campina Grande (UFCG),2017,Anais,Artigos,A9963,PB
+A0660,A0660,Universidade Federal de Campina Grande (UFCG),2017,Anais,Artigos,A9963,PB
+A0679,A0679,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9964,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9964,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9964,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9964,MG
+A0367,A0367,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9964,MG
+A0737,A0737,Universidade Federal do Rio Grande do Norte (UFRN),2017,Anais,Artigos,A9965,RN
+A0469,A0469,Universidade Federal do Rio Grande do Norte (UFRN),2017,Anais,Artigos,A9965,RN
+A0213,A0213,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2017,Anais,Artigos,A9966,RJ
+A0126,A0126,Universidade Federal do Estado do Rio de Janeiro (UNIRIO),2017,Anais,Artigos,A9966,RJ
+A0098,A0098,Centro Universitário do Norte (UNINORTE) | Universidade Federal do Amazonas (UFAM) | Universidade do Estado do Amazonas (UEA),2017,Anais,Artigos,A9967,AM
+A0301,A0301,Centro Universitário do Norte (UNINORTE),2017,Anais,Artigos,A9967,AM
+A0606,A0606,Centro Universitário do Norte (UNINORTE),2017,Anais,Artigos,A9967,AM
+A0130,A0130,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9967,AM
+A0694,A0694,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9968,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9968,MG
+A0292,A0292,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9968,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9968,MG
+A0061,A0061,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2017,Anais,Artigos,A9968,MG
+A0332,A0332,Universidade de Fortaleza (UNIFOR),2017,Anais,Artigos,A9969,CE
+A0105,A0105,Universidade de Fortaleza (UNIFOR),2017,Anais,Artigos,A9969,CE
+A0626,A0626,Universidade Federal do Ceará (UFC),2017,Anais,Artigos,A9969,CE
+A0494,A0494,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9944,AM
+A0738,A0738,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9944,AM
+A0345,A0345,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9944,AM
+A0006,A0006,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9944,AM
+A0500,A0500,Universidade Federal de Santa Catarina (UFSC),2017,Anais,Artigos,A9945,SC
+A0484,A0484,Universidade Federal do Rio Grande do Sul (UFRGS),2017,Anais,Artigos,A9945,RS
+A0437,A0437,"Télé-université, Universidade de Quebec (TÉLUQ)",2017,Anais,Artigos,A9945,EXT
+A0506,A0506,Universidade Federal de Santa Catarina (UFSC),2017,Anais,Artigos,A9945,SC
+A0480,A0480,Universidade Federal de Santa Catarina (UFSC),2017,Anais,Artigos,A9945,SC
+A0642,A0642,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0570,A0570,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0374,A0374,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0663,A0663,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0515,A0515,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0409,A0409,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0543,A0543,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0658,A0658,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0563,A0563,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0215,A0215,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0678,A0678,Universidade Regional de Blumenau (FURB),2017,Anais,Artigos,A9946,SC
+A0269,A0269,Universidade Federal de Santa Catarina (UFSC),2017,Anais,Artigos,A9947,SC
+A0559,A0559,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2017,Anais,Artigos,A9947,RS
+A0088,A0088,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2017,Anais,Artigos,A9947,RS
+A0134,A0134,Universidade Federal do Rio Grande do Sul (UFRGS),2017,Anais,Artigos,A9947,RS
+A0093,A0093,Universidade Federal do Amazonas (UFAM),2017,Anais,Artigos,A9948,AM
+A0102,A0102,Universidade do Estado do Amazonas (UEA) | Samsung Ocean Center,2017,Anais,Artigos,A9948,AM
+A0539,A0539,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2017,Anais,Artigos,A9949,RS
+A0438,A0438,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2017,Anais,Artigos,A9949,RS
+A0088,A0088,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2017,Anais,Artigos,A9949,RS
+A0676,A0676,Instituto Federal Farroupilha (IFFar),2017,Anais,Artigos,A9950,RS
+A0779,A0779,Instituto Federal Farroupilha (IFFar),2017,Anais,Artigos,A9950,RS
+A0470,A0470,Instituto Federal Farroupilha (IFFar),2017,Anais,Artigos,A9950,RS
+A0120,A0120,Universidade Federal do Rio de Janeiro (UFRJ),2017,Anais,Artigos,A9951,RJ
+A0577,A0577,Universidade Federal do Rio de Janeiro (UFRJ),2017,Anais,Artigos,A9951,RJ
+A0781,A0781,Universidade Federal do Rio de Janeiro (UFRJ),2017,Anais,Artigos,A9951,RJ
+A0001,A0001,Universidade Federal do Rio de Janeiro (UFRJ),2017,Anais,Artigos,A9951,RJ
+A0014,A0014,Universidade Federal do Rio de Janeiro (UFRJ),2017,Anais,Artigos,A9951,RJ
+A0293,A0293,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2017,Anais,Artigos,A9952,RS
+A0022,A0022,Universidade Tecnológica Federal do Paraná (UTFPR) | Northern Arizona University (NAU),2017,Anais,Artigos,A9952,PR
+A0043,A0043,Pontifical Catholic University of Rio Grande do Sul (PUCRS),2017,Anais,Artigos,A9952,RS
+A0313,A0313,Pontifícia Universidade Católica de Minas Gerais (PUC Minas),2016,Anais,Artigos,A9488,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2016,Anais,Artigos,A9488,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2016,Anais,Artigos,A9488,MG
+A0759,A0759,Faculdade de Ciências Médicas de Minas Gerais,2016,Anais,Artigos,A9488,MG
+A0383,A0383,Universidade Federal de São João del-Rei (UFSJ),2016,Anais,Artigos,A9488,MG
+A0616,A0616,Universidade Federal de Minas Gerais (UFMG) | Universidade Federal dos Vales do Jequitinhonha e Mucuri (UFVJM),2016,Anais,Artigos,A9489,MG
+A0551,A0551,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9489,MG
+A0337,A0337,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9489,MG
+A0039,A0039,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9489,MG
+A0702,A0702,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9489,MG
+A0082,A0082,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9490,MG
+A0600,A0600,Pontifícia Universidade Católica de Minas Gerais (PUC Minas),2016,Anais,Artigos,A9490,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2016,Anais,Artigos,A9490,MG
+A0116,A0116,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9491,MG
+A0593,A0593,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9491,MG
+A0560,A0560,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9491,MG
+A0039,A0039,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9491,MG
+A0079,A0079,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9491,MG
+A0426,A0426,Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio),2016,Anais,Artigos,A9492,RJ
+A0159,A0159,Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio),2016,Anais,Artigos,A9492,RJ
+A0080,A0080,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9493,MG
+A0439,A0439,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9493,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9493,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9493,MG
+A0085,A0085,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9493,MG
+A0068,A0068,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9493,MG
+A0133,A0133,Universidade Federal da Bahia (UFBA),2016,Anais,Artigos,A9493,BA
+A0318,A0318,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9494,SC
+A0330,A0330,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9494,SC
+A0072,A0072,Instituto Tecnológico de Aeronáutica (ITA),2016,Anais,Artigos,A9494,SP
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9494,SC
+A0290,A0290,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9495,PA
+A0087,A0087,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9495,PA
+A0711,A0711,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9495,PA
+A0653,A0653,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9495,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9495,PA
+A0475,A0475,Universidade de São Paulo (USP) | Pontifícia Universidade Católica de São Paulo (PUC-SP),2016,Anais,Artigos,A9496,SP
+A0022,A0022,Universidade Tecnológica Federal do Paraná (UTFPR),2016,Anais,Artigos,A9496,PR
+A0200,A0200,Universidade de São Paulo (USP),2016,Anais,Artigos,A9496,SP
+A0684,A0684,Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio),2016,Anais,Artigos,A9497,RJ
+A0159,A0159,Pontifícia Universidade Católica do Rio de Janeiro (PUC-Rio),2016,Anais,Artigos,A9497,RJ
+A0263,A0263,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9498,MG
+A0587,A0587,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9498,MG
+A0039,A0039,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9498,MG
+A0079,A0079,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9498,MG
+A0681,A0681,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9498,MG
+A0463,A0463,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9499,AM
+A0056,A0056,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9499,AM
+A0214,A0214,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9499,AM
+A0609,A0609,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9499,AM
+A0709,A0709,Universidade Federal do Espírito Santo (UFES),2016,Anais,Artigos,A9500,ES
+A0667,A0667,Universidade Federal do Espírito Santo (UFES),2016,Anais,Artigos,A9500,ES
+A0585,A0585,Universidade Federal do Espírito Santo (UFES),2016,Anais,Artigos,A9500,ES
+A0687,A0687,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2016,Anais,Artigos,A9501,RS
+A0088,A0088,"Instituto Federal de Educação, Ciência e Tecnologia Sul-rio-grandense (IFSul)",2016,Anais,Artigos,A9501,RS
+A0134,A0134,Universidade Federal do Rio Grande do Sul (UFRGS),2016,Anais,Artigos,A9501,RS
+A0403,A0403,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9502,AM
+A0498,A0498,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9502,AM
+A0335,A0335,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9502,AM
+A0556,A0556,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2016,Anais,Artigos,A9503,MG
+A0033,A0033,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2016,Anais,Artigos,A9503,MG
+A0082,A0082,Universidade Federal de Minas Gerais (UFMG),2016,Anais,Artigos,A9503,MG
+A0034,A0034,Centro Federal de Educação Tecnológica de Minas Gerais (CEFET-MG),2016,Anais,Artigos,A9503,MG
+A0094,A0094,Universidade Tecnológica Federal do Paraná (UTFPR),2016,Anais,Artigos,A9504,PR
+A0022,A0022,Universidade Tecnológica Federal do Paraná (UTFPR),2016,Anais,Artigos,A9504,PR
+A0200,A0200,Universidade de São Paulo (USP),2016,Anais,Artigos,A9504,SP
+A0093,A0093,Universidade Federal do Amazonas (UFAM) | Fundação Paulo Feitoza (FPF Tech),2016,Anais,Artigos,A9505,AM
+A0141,A0141,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9505,AM
+A0274,A0274,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9505,AM
+A0365,A0365,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9505,AM
+A0102,A0102,Universidade do Estado do Amazonas (UEA),2016,Anais,Artigos,A9505,AM
+A0067,A0067,Universidade Federal do Amazonas (UFAM),2016,Anais,Artigos,A9505,AM
+A0053,A0053,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9506,PA
+A0004,A0004,Universidade Federal do Pará (UFPA),2016,Anais,Artigos,A9506,PA
+A0603,A0603,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9507,MG
+A0428,A0428,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9507,MG
+A0015,A0015,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9507,MG
+A0021,A0021,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9507,MG
+A0068,A0068,Universidade Federal de Juiz de Fora (UFJF),2016,Anais,Artigos,A9507,MG
+A0080,A0080,Universidade Federal do Rio de Janeiro (UFRJ),2016,Anais,Artigos,A9507,RJ
+A0138,A0138,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9508,SC
+A0341,A0341,Instituto Federal de Santa Catarina (IFSC),2016,Anais,Artigos,A9508,SC
+A0533,A0533,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9508,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9508,SC
+A0764,A0764,Universidade Federal de Alagoas (UFAL),2016,Anais,Artigos,A9509,AL
+A0451,A0451,Universidade Federal de Alagoas (UFAL),2016,Anais,Artigos,A9509,AL
+A0540,A0540,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9510,SC
+A0002,A0002,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9510,SC
+A0466,A0466,Universidade do Estado de Santa Catarina (UDESC),2016,Anais,Artigos,A9510,SC
+A0072,A0072,Instituto Tecnológico de Aeronáutica (ITA),2016,Anais,Artigos,A9510,SP
+A0736,A0736,Universidade Federal do Espírito Santo (UFES),2016,Anais,Artigos,A9511,ES
+A0312,A0312,Universidade Federal do Espírito Santo (UFES) | Universidade Federal do Rio Grande do Sul (UFRGS),2016,Anais,Artigos,A9511,ES
+A0720,A0720,Universidade Federal do Rio de Janeiro (UFRJ),2016,Anais,Artigos,A9512,RJ
+A0008,A0008,Universidade Federal do Rio de Janeiro (UFRJ),2016,Anais,Artigos,A9512,RJ
+A0003,A0003,Universidade Federal do Rio de Janeiro (UFRJ),2016,Anais,Artigos,A9512,RJ
+A0280,A0280,Universidade Federal do Rio de Janeiro (UFRJ),2016,Anais,Artigos,A9512,RJ
+A0124,A0124,Universidade Federal do Rio de Janeiro (UFRJ),2016,Anais,Artigos,A9512,RJ
