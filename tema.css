@@ -1,0 +1,82 @@
+/*
+ * tema.css - tokens de estilo do painel fora da plataforma de publicação.
+ *
+ * A página usa variáveis de design (--cds-*, --color-*, --font-*). Na plataforma do Claude,
+ * elas vêm prontas; aqui, este arquivo define valores equivalentes para o GitHub Pages.
+ * Carregue este arquivo antes da folha de estilos da página (já feito no index.html).
+ */
+:root {
+  /* fontes */
+  --ff: Georgia, 'Times New Roman', serif;
+  --ffd: Georgia, 'Times New Roman', serif;
+  --font-anthropic-sans: Arial, 'Helvetica Neue', Helvetica, sans-serif;
+  --font-anthropic-serif: Georgia, 'Times New Roman', serif;
+  --cds-font-size-caption: 0.8rem;
+  --cds-font-size-body: 0.95rem;
+  --cds-font-size-heading: 1.15rem;
+  --cds-font-size-title: 1.6rem;
+  --cds-font-weight-medium: 500;
+
+  /* espaçamentos e formas */
+  --cds-gap-sm: 0.5rem;
+  --cds-gap-md: 1rem;
+  --cds-gap-xl: 1.75rem;
+  --cds-pad-xs: 0.25rem;
+  --cds-pad-sm: 0.5rem;
+  --cds-pad-lg: 1.25rem;
+  --cds-radius: 8px;
+
+  /* cores (tema claro) */
+  --color-bg: #f7f7f5;
+  --color-panel: #ffffff;
+  --color-fg: #1d1d1b;
+  --color-fg-muted: #6b6a66;
+  --color-border-line: #e3e2de;
+  --cds-border: #e3e2de;
+  --cds-text-secondary: #6b6a66;
+  --cds-surface-popover: #ffffff;
+  --cds-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.12);
+  --cds-chart-muted: #9a9892;
+  --cds-chart-grid: #e8e7e3;
+  --cds-chart-axis: #6b6a66;
+
+  --cds-dur-slow: 300ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #1b1b19;
+    --color-panel: #252523;
+    --color-fg: #ecebe6;
+    --color-fg-muted: #a8a69f;
+    --color-border-line: #3a3937;
+    --cds-border: #3a3937;
+    --cds-text-secondary: #a8a69f;
+    --cds-surface-popover: #2c2c2a;
+    --cds-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.5);
+    --cds-chart-muted: #6e6d68;
+    --cds-chart-grid: #3a3937;
+    --cds-chart-axis: #a8a69f;
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-bg: #1b1b19;
+  --color-panel: #252523;
+  --color-fg: #ecebe6;
+  --color-fg-muted: #a8a69f;
+  --color-border-line: #3a3937;
+  --cds-border: #3a3937;
+  --cds-text-secondary: #a8a69f;
+  --cds-surface-popover: #2c2c2a;
+  --cds-shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --cds-chart-muted: #6e6d68;
+  --cds-chart-grid: #3a3937;
+  --cds-chart-axis: #a8a69f;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--ff);
+}
