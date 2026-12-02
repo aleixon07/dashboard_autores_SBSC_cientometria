@@ -3,6 +3,7 @@
  *
  * A página usa variáveis de design (--cds-*, --color-*, --font-*). Na plataforma do Claude,
  * elas vêm prontas; aqui, este arquivo define valores equivalentes para o GitHub Pages.
+ * O painel marca o modo escolhido em <html data-mode="light|dark">. Sem essa marca, segue o sistema.
  * Carregue este arquivo antes da folha de estilos da página (já feito no index.html).
  */
 :root {
@@ -44,7 +45,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root:not([data-mode="light"]) {
     --color-bg: #1b1b19;
     --color-panel: #252523;
     --color-fg: #ecebe6;
@@ -60,7 +61,7 @@
   }
 }
 
-:root[data-theme="dark"] {
+:root[data-mode="dark"] {
   --color-bg: #1b1b19;
   --color-panel: #252523;
   --color-fg: #ecebe6;
