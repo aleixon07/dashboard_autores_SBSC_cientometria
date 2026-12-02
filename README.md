@@ -245,6 +245,6 @@ Se você encontrar um dado incorreto ou quiser contribuir com uma correção de 
 
 - **Licença:** [a definir pelo autor, por exemplo CC BY 4.0 para os dados e MIT para o código].
 - **Citação:** [a preencher após a publicação do DOI no Zenodo].
-- **Contato:** [a preencher].
+- **Contato:** email: alexandre.2021307059@aluno.iffar.edu.br | telefone: 55 99911-1399.
 
 Este painel e os scripts foram desenvolvidos com auxílio de IA generativa (Claude, da Anthropic). As decisões de escopo, as definições e a validação dos resultados foram tomadas pelos autores.
