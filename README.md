@@ -246,7 +246,7 @@ Se você encontrar um dado incorreto ou quiser contribuir com uma correção de 
 ## 9. Licença, citação e contato
 
 - **Licença:** Creative Commons Atribuição 4.0 Internacional (CC BY 4.0). Texto completo: https://creativecommons.org/licenses/by/4.0/legalcode
-- **Citação:** [a preencher após a publicação do DOI no Zenodo].
+- **Citação:** 10.5281/zenodo.24729068
 - **Contato:** email: alexandre.2021307059@aluno.iffar.edu.br | telefone: 55 99911-1399.
 
 Este painel e os scripts foram desenvolvidos com auxílio de IA generativa (Claude, da Anthropic). As decisões de escopo, as definições e a validação dos resultados foram tomadas pelos autores.
